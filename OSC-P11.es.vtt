@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+La mente como señal
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P11 · Sonificar EEG simulado y real
+
+3
+00:00:18.422 --> 00:00:28.453
+Mind Monitor (Muse) envía /muse/elements/alpha_absolute…
+al puerto 5000; el puente lo traduce.
+
+4
+00:00:28.503 --> 00:00:36.054
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:36.104 --> 00:00:44.101
+Sin casco: el simulador, en
+estado «relajado», y cómo suena.
+
+6
+00:00:46.952 --> 00:00:54.587
+Configura el laboratorio para que el
+registro se clasifique como «concentrado».
+
+7
+00:00:54.637 --> 00:01:03.294
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+8
+00:01:03.344 --> 00:01:09.666
+El simulador en estado
+«concentrado»: sube beta, baja alfa.
+
+9
+00:01:09.716 --> 00:01:17.198
+Por qué importa: Antes de sonificar,
+hay que saber reconocer el estado en los
+
+10
+00:01:17.248 --> 00:01:22.102
+números.
+
+11
+00:01:22.152 --> 00:01:28.019
+Asigna al menos 3 bandas a
+parámetros sonoros distintos.
+
+12
+00:01:28.069 --> 00:01:44.788
+Tres bandas a tres parámetros
+distintos: alfa, beta y theta.
+
+13
+00:01:44.838 --> 00:01:52.702
+Por qué importa: Dos bandas al mismo
+parámetro se anulan entre sí y no se
+
+14
+00:01:52.752 --> 00:01:55.753
+distinguen.
+
+15
+00:01:55.803 --> 00:02:02.824
+Completa en el laboratorio el protocolo:
+consentimiento, anonimización,
+
+16
+00:02:02.874 --> 00:02:07.126
+almacenamiento y finalidad.
+
+17
+00:02:07.176 --> 00:02:14.659
+Cada campo con al menos una frase
+concreta: quién, qué, dónde, cuánto tiempo.
+
+18
+00:02:14.709 --> 00:02:23.177
+Por qué importa: Sin protocolo no se
+registra a nadie: es requisito del producto.
+
+19
+00:02:23.227 --> 00:02:31.017
+Las potencias relativas son β = 0,3, α =
+0,2 y θ = 0,1. ¿Cuánto vale el índice de
+
+20
+00:02:31.067 --> 00:02:34.084
+atención del curso?
+
+21
+00:02:34.134 --> 00:02:37.847
+Se calcula y se escribe: 0.5
+
+22
+00:02:37.897 --> 00:02:45.688
+Por qué importa: r/(1 + r) lleva una razón
+sin límite a 0–1, listo para cualquier
+
+23
+00:02:45.738 --> 00:02:50.664
+mapeo.
+
+24
+00:02:50.714 --> 00:02:58.658
+Sonifica las bandas del EEG (registro real
+con consentimiento firmado, o simulado)
+
+25
+00:02:58.708 --> 00:03:06.112
+con al menos 3 bandas a parámetros
+distintos y un artefacto como disparador.
+
+26
+00:03:06.162 --> 00:03:21.011
+Tres bandas a tres parámetros
+distintos: alfa, beta y theta.
+
+27
+00:03:21.061 --> 00:03:28.544
+Cada campo con al menos una frase
+concreta: quién, qué, dónde, cuánto tiempo.
+
+28
+00:03:28.594 --> 00:03:36.758
+✔ Lo medible lo revisa la plataforma;
+la defensa y la calidad, tu docente.

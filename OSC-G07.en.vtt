@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Open Stage Control
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G07 · Guide · Open
+Stage Control and TouchOSC
+
+3
+00:00:27.400 --> 00:00:31.150
+1 · Headless server: --send
+127.0.0.1:9002 and --osc-port 7000
+
+4
+00:00:31.200 --> 00:00:35.350
+2 · XY pad, faders and the
+syllabus mapping switch
+
+5
+00:00:35.400 --> 00:00:40.667
+3 · The monitor shows every
+message leaving the browser
+
+6
+00:00:44.417 --> 00:00:54.617
+The XY pad sends /tspm/datos/pad/xy
+,ff at about 30 messages per second
+
+7
+00:00:58.417 --> 00:01:07.617
+Faders c1–c3 and the switch:
+/tspm/mapeo/1 goes from lineal to granular
+
+8
+00:01:08.417 --> 00:01:24.617
+Note button and calm fader:
+the same session works in TouchOSC
+
+9
+00:01:29.217 --> 00:01:31.767
+✓ Versionable JSON session in
+08_Ejemplos_OSC/10_Dispositivos
+
+10
+00:01:31.817 --> 00:01:36.667
+✓ A phone browser is just
+another client of the same server
+
+11
+00:01:36.717 --> 00:01:40.583
+✓ TouchOSC: same addresses,
+different editor
+
+12
+00:01:41.733 --> 00:01:52.133
+Use it in week 10 · From gesture to
+message: calibrating and filtering

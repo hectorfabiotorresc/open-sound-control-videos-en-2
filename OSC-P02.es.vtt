@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Todo cabe en cuatro bytes
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P02 · Construir y leer mensajes
+en hexadecimal y en Wireshark
+
+3
+00:00:18.436 --> 00:00:29.168
+Wireshark con el filtro udp.port == 9002 y «Decode
+As… → OSC»: cada campo del mensaje, separado.
+
+4
+00:00:29.218 --> 00:00:36.771
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:36.821 --> 00:00:42.842
+En el laboratorio: /a 1 escrito
+a mano, bloque por bloque.
+
+6
+00:00:42.892 --> 00:00:48.376
+Primero el mensaje /a 1:
+sus bytes aparecen debajo.
+
+7
+00:00:48.426 --> 00:00:54.802
+Ahora a mano: cada bloque son
+4 bytes; el relleno son ceros.
+
+8
+00:00:57.653 --> 00:00:59.364
+0.
+
+9
+00:00:59.414 --> 00:01:08.084
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+10
+00:01:08.134 --> 00:01:13.766
+Primero el mensaje /f 1.0:
+sus bytes aparecen debajo.
+
+11
+00:01:13.816 --> 00:01:19.991
+Ahora a mano: cada bloque son
+4 bytes; el relleno son ceros.
+
+12
+00:01:20.041 --> 00:01:27.906
+Por qué importa: El 3f 80 00 00 aparece
+en todos los volcados de OSC: reconocerlo
+
+13
+00:01:27.956 --> 00:01:32.188
+ahorra horas de depuración.
+
+14
+00:01:32.238 --> 00:01:37.798
+Escribe a mano el mensaje
+/s con la cadena "hola".
+
+15
+00:01:37.848 --> 00:01:43.713
+Primero el mensaje /s "hola":
+sus bytes aparecen debajo.
+
+16
+00:01:43.763 --> 00:01:50.373
+Ahora a mano: cada bloque son
+4 bytes; el relleno son ceros.
+
+17
+00:01:50.423 --> 00:01:57.982
+Por qué importa: Olvidar que una cadena
+de 4 letras ocupa 8 es el error de
+
+18
+00:01:58.032 --> 00:02:02.118
+alineación más frecuente.
+
+19
+00:02:02.168 --> 00:02:09.648
+En un volcado ves el argumento 43 dc 00
+00 con la etiqueta ,f. ¿Qué valor es?
+
+20
+00:02:09.698 --> 00:02:12.717
+La respuesta: 440.0
+
+21
+00:02:12.767 --> 00:02:20.788
+Por qué importa: La etiqueta manda: los
+mismos bytes significan cosas distintas
+
+22
+00:02:20.838 --> 00:02:24.074
+según el tipo.
+
+23
+00:02:24.124 --> 00:02:25.837
+0?
+
+24
+00:02:25.887 --> 00:02:29.522
+Se calcula y se escribe: 32
+
+25
+00:02:29.572 --> 00:02:37.437
+Por qué importa: Calcular tamaños te permite
+estimar el ancho de banda de un flujo
+
+26
+00:02:37.487 --> 00:02:42.724
+de datos.
+
+27
+00:02:42.774 --> 00:02:50.788
+Escribe a mano y verifica 5 mensajes: int32,
+float32, string, blob y verdadero/falso
+
+28
+00:02:50.838 --> 00:02:57.165
+(los cuatro primeros con el
+laboratorio, el blob con osc_min).
+
+29
+00:02:57.215 --> 00:03:03.926
+Primero el mensaje /tspm/synth/a/gate
+1: sus bytes aparecen debajo.
+
+30
+00:03:03.976 --> 00:03:18.872
+Ahora a mano: cada bloque son
+4 bytes; el relleno son ceros.

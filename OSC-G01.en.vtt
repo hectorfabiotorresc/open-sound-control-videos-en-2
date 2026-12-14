@@ -1,0 +1,64 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Protokol
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G01 · Guide · Protokol
+
+3
+00:00:27.400 --> 00:00:30.750
+1 · OSC tab, port and the Enabled box
+
+4
+00:00:30.800 --> 00:00:34.950
+2 · Each line: source,
+address, type tags and values
+
+5
+00:00:35.000 --> 00:00:39.458
+3 · Marker and Clear to document a test
+
+6
+00:00:43.208 --> 00:00:49.908
+Enabled: Protokol listens on
+the port you choose (here 8000)
+
+7
+00:00:50.708 --> 00:00:54.638
+A message with every
+type tag and a bundle:
+
+8
+00:00:54.678 --> 00:00:57.908
+Protokol shows each argument's type
+
+9
+00:01:01.708 --> 00:01:11.908
+A sine stream: every line is a UDP
+message with address, type and value
+
+10
+00:01:12.708 --> 00:01:24.408
+Marker drops a mark in the log:
+that is how tests are separated
+
+11
+00:01:29.008 --> 00:01:33.458
+✓ Protokol: the first place to
+look when something is silent
+
+12
+00:01:33.508 --> 00:01:36.358
+✓ Course monitoring port: 9002
+
+13
+00:01:36.408 --> 00:01:40.958
+✓ Address + type tag + arguments
+
+14
+00:01:42.108 --> 00:01:52.508
+Use it in week 1 · From MIDI to
+the network: the birth of OSC

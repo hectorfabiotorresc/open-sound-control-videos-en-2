@@ -1,0 +1,147 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+The scene listens
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P14 · Animation by OSC
+and collisions that sound
+
+3
+00:00:18.427 --> 00:00:28.010
+In Blender, the course add-on receives on
+9100 and moves objects with bpy.app.timers.
+
+4
+00:00:28.060 --> 00:00:35.610
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:35.660 --> 00:00:41.528
+Falling objects: every bounce
+is a message and a sound.
+
+6
+00:00:41.578 --> 00:00:52.474
+Objects that fall and bounce; each collision
+sends /tspm/escena/choque and sounds.
+
+7
+00:00:55.325 --> 00:01:03.272
+Run a scene with at least
+3 objects and let at
+
+8
+00:01:03.322 --> 00:01:07.644
+least 10 sonified collisions happen.
+
+9
+00:01:07.694 --> 00:01:16.354
+“What will be checked”: the
+grading criteria, before you start.
+
+10
+00:01:16.404 --> 00:01:31.171
+Objects that fall and bounce; each collision
+sends /tspm/escena/choque and sounds.
+
+11
+00:01:31.221 --> 00:01:39.244
+Why it matters: With three objects at
+different speeds the scene gets its own
+
+12
+00:01:39.294 --> 00:01:42.219
+rhythm.
+
+13
+00:01:42.269 --> 00:01:50.214
+Build a collision in the message lab:
+/tspm/escena/choque with the object's name,
+
+14
+00:01:50.264 --> 00:01:54.361
+the speed and the height.
+
+15
+00:01:54.411 --> 00:02:01.205
+Address /tspm/escena/choque and
+arguments that give the tag ,sff.
+
+16
+00:02:01.255 --> 00:02:07.883
+The point decides the type: 440.0
+is a float (f), 7 is an int (i).
+
+17
+00:02:07.933 --> 00:02:15.416
+Why it matters: If Blender, Unity and
+the web send the same message, the same
+
+18
+00:02:15.466 --> 00:02:19.622
+receiver works for all.
+
+19
+00:02:19.672 --> 00:02:27.608
+A 30 s animation at 24 frames per second
+sends the position on each frame. How many
+
+20
+00:02:27.658 --> 00:02:32.833
+position messages does it send per object?
+
+21
+00:02:32.883 --> 00:02:36.598
+Work it out and type it: 720
+
+22
+00:02:36.648 --> 00:02:44.123
+Why it matters: With 10 objects that's
+7200 messages: enough to swamp a slow
+
+23
+00:02:44.173 --> 00:02:50.173
+receiver; send only what you'll sonify.
+
+24
+00:02:50.223 --> 00:02:58.089
+Order the steps to get the final video
+with collisions sounding in sync.
+
+25
+00:02:58.139 --> 00:03:03.693
+The steps are put in order
+with each row's ↑ arrows.
+
+26
+00:03:03.743 --> 00:03:11.764
+Why it matters: Rendering isn't real time:
+sending OSC during the render desyncs the
+
+27
+00:03:11.814 --> 00:03:15.739
+sound.
+
+28
+00:03:15.789 --> 00:03:23.801
+Make a 20–40 s animation driven by OSC
+(data, sensor or EEG) and a scene that sends
+
+29
+00:03:23.851 --> 00:03:29.255
+positions and collisions
+sonified in SC or Pd.
+
+30
+00:03:29.305 --> 00:03:48.959
+Objects that fall and bounce; each collision
+sends /tspm/escena/choque and sounds.
+
+31
+00:03:49.009 --> 00:03:57.171
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

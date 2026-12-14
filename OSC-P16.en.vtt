@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Let your data sound
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P16 · Filling in the log
+and preparing the defence
+
+3
+00:00:18.429 --> 00:00:27.462
+The defence: 10 minutes, the system
+sounding live and the log in the repository.
+
+4
+00:00:27.512 --> 00:00:35.057
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:37.909 --> 00:00:45.540
+Add to the log at least
+3 nodes with name and
+
+6
+00:00:45.590 --> 00:00:49.914
+port, and state at least 2 mappings.
+
+7
+00:00:49.964 --> 00:00:58.551
+“What will be checked”: the
+grading criteria, before you start.
+
+8
+00:00:58.601 --> 00:01:21.252
+The system's nodes: who sends,
+who sounds, on which port.
+
+9
+00:01:21.302 --> 00:01:29.304
+Why it matters: Without documented
+ports nobody else can set up the system.
+
+10
+00:01:29.354 --> 00:01:36.139
+Complete the title, members
+and description in the log.
+
+11
+00:01:36.189 --> 00:01:43.664
+Each field with at least one concrete
+sentence: who, what, where, how long.
+
+12
+00:01:43.714 --> 00:01:51.576
+Why it matters: It's the first thing an
+evaluator or someone reproducing your work
+
+13
+00:01:51.626 --> 00:01:56.705
+reads.
+
+14
+00:01:56.755 --> 00:02:03.770
+Complete the project's AI use
+declaration and ethics protocol.
+
+15
+00:02:03.820 --> 00:02:11.299
+Each field with at least one concrete
+sentence: who, what, where, how long.
+
+16
+00:02:11.349 --> 00:02:19.365
+Why it matters: Declaring AI and protecting
+data is part of professional work, not a
+
+17
+00:02:19.415 --> 00:02:23.643
+formality.
+
+18
+00:02:23.693 --> 00:02:31.556
+Your system has a sensor sending 3 channels
+at 50 Hz (one message per channel), an
+
+19
+00:02:31.606 --> 00:02:39.234
+EEG sending 7 messages at 10 Hz and an
+IanniX score with 3 cursors at 50 Hz.
+
+20
+00:02:39.284 --> 00:02:42.993
+Work it out and type it: 370
+
+21
+00:02:43.043 --> 00:02:51.060
+Why it matters: Knowing the traffic lets
+you decide whether to bundle or lower rates
+
+22
+00:02:51.110 --> 00:02:55.265
+before the concert.
+
+23
+00:02:55.315 --> 00:03:02.792
+Hand in on Moodle the repository link,
+the 3–5 min video and the complete log
+
+24
+00:03:02.842 --> 00:03:09.931
+(exported from the platform);
+defend the project in class.
+
+25
+00:03:09.981 --> 00:03:30.766
+The system's nodes: who sends,
+who sounds, on which port.
+
+26
+00:03:30.816 --> 00:03:44.728
+Each field with at least one concrete
+sentence: who, what, where, how long.
+
+27
+00:03:44.778 --> 00:03:52.934
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

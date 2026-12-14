@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Python
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G05 · Guía · Python y python-osc
+
+3
+00:00:27.400 --> 00:00:30.350
+1 · monitor_osc.py escucha
+y decodifica cada mensaje
+
+4
+00:00:30.400 --> 00:00:33.750
+2 · emisor_pruebas.py envía tipos,
+bundles y datos continuos
+
+5
+00:00:33.800 --> 00:00:38.250
+3 · Las pruebas de osc_min.py
+comprueban la codificación
+
+6
+00:00:42.000 --> 00:00:51.200
+El monitor en el puerto 9002:
+dirección, etiqueta de tipos y valores
+
+7
+00:00:52.000 --> 00:01:02.700
+Un bundle con timetag y un dato
+senoidal: cada línea es un paquete UDP
+
+8
+00:01:06.500 --> 00:01:20.700
+Las pruebas de la biblioteca del
+curso y un ping de ida y vuelta
+
+9
+00:01:25.300 --> 00:01:27.850
+✓ Emisor(host,
+puerto).enviar(dirección, *args)
+
+10
+00:01:27.900 --> 00:01:31.550
+✓ El monitor muestra
+lo que de verdad llega
+
+11
+00:01:31.600 --> 00:01:35.458
+✓ Ejemplos: 08_Ejemplos_OSC/01_Python
+
+12
+00:01:36.608 --> 00:01:47.008
+Úsala en la semana 3 · El tiempo y
+la red: bundles, timetags y patrones

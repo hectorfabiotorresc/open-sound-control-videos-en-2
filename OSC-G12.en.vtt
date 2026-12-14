@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Unity
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G12 · Guide · Unity:
+the Constelación game
+
+3
+00:00:27.400 --> 00:00:30.350
+1 · OscEmisor.cs: /tspm/juego/evento
+to SuperCollider 57120
+
+4
+00:00:30.400 --> 00:00:34.550
+2 · OscReceptor.cs listens on 9200
+without blocking the main thread
+
+5
+00:00:34.600 --> 00:00:39.458
+3 · Fog and calm change
+the game from outside
+
+6
+00:00:43.208 --> 00:01:06.408
+-demo mode: every star and every crash
+is an OSC event sounding in SuperCollider
+
+7
+00:01:10.208 --> 00:01:28.908
+Python sends /tspm/juego/estado
+fog and calm: the world responds
+
+8
+00:01:33.508 --> 00:01:39.558
+✓ Network thread → queue → Update():
+never touch the scene from the thread
+
+9
+00:01:39.608 --> 00:01:42.158
+✓ Project: 08_Ejemplos_OSC/08_Unity
+
+10
+00:01:42.208 --> 00:01:46.750
+✓ BCI relaxation can come back as «calm»
+
+11
+00:01:47.900 --> 00:01:58.300
+Use it in week 15 · The
+game as an instrument

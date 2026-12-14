@@ -1,0 +1,76 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.600
+OSC-INS2 · Unit 2 · Synthesis
+and code environments
+
+2
+00:00:07.500 --> 00:00:11.500
+Unit 2 brings sound.
+
+3
+00:00:12.500 --> 00:00:16.786
+You'll receive OSC in Pure Data and
+SuperCollider and send it from Python.
+
+4
+00:00:16.826 --> 00:00:18.715
+And we'll introduce the theory of
+
+5
+00:00:18.755 --> 00:00:21.404
+sonification: audification,
+parameter mapping,
+
+6
+00:00:21.444 --> 00:00:24.542
+model-based sonification,
+auditory icons and earcons.
+
+7
+00:00:25.542 --> 00:00:28.500
+The key idea of this unit is the mapping.
+
+8
+00:00:28.540 --> 00:00:30.109
+Linear or exponential?
+
+9
+00:00:30.149 --> 00:00:32.669
+Quantised to a scale or continuous?
+
+10
+00:00:32.709 --> 00:00:35.886
+Rising data, rising
+pitch — or the opposite?
+
+11
+00:00:35.926 --> 00:00:37.276
+Smooth or granular?
+
+12
+00:00:37.316 --> 00:00:42.541
+Each decision reveals something about
+the data and hides something else.
+
+13
+00:00:42.581 --> 00:00:48.465
+From now on, every product asks you for
+at least two mappings of the same stream,
+
+14
+00:00:48.505 --> 00:00:50.625
+and for your ears' judgement.
+
+15
+00:00:51.625 --> 00:00:55.103
+In week 6 you'll work with a real dataset.
+
+16
+00:00:55.143 --> 00:00:57.700
+Check its licence, and cite it.
+
+17
+00:00:57.740 --> 00:00:59.583
+Data have authors too.

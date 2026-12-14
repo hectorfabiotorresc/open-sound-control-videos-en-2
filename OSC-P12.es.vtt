@@ -1,0 +1,30 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+El estudio responde
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P12 · Logic Pro y
+Ableton controlados por OSC
+
+3
+00:00:18.420 --> 00:00:30.454
+Logic Pro: osc_a_midi.py escucha en el 8000 y envía MIDI
+por el IAC Driver; Logic sigue el MMC y aprende los CC (⌘L).
+
+4
+00:00:30.504 --> 00:00:38.057
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:38.107 --> 00:00:45.051
+El mismo «play» en Logic Pro y en
+Ableton tiene direcciones distintas.
+
+6
+00:00:45.101 --> 00:00:45.898
+El DAW: Logic Pro. Cada uno tiene
+su propio mapa de direcciones.

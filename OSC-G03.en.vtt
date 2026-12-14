@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+SuperCollider
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G03 · Guide · SuperCollider
+
+3
+00:00:27.400 --> 00:00:32.350
+1 · s.boot: the audio server
+and sclang's port 57120
+
+4
+00:00:32.400 --> 00:00:36.150
+2 · OSCFunc.trace shows
+everything that arrives in Post
+
+5
+00:00:36.200 --> 00:00:40.667
+3 · OSCdef binds an address to a sound
+
+6
+00:00:44.417 --> 00:00:48.117
+Each line is evaluated with Shift +
+Enter: the server is already running
+
+7
+00:00:48.917 --> 00:00:55.117
+OSCFunc.trace(true): /tspm/synth/a/nota
+arrives with its frequency and amplitude
+
+8
+00:00:58.917 --> 00:01:13.117
+OSCdef(\nota, …): every message creates
+a Synth; Python plays a pentatonic line
+
+9
+00:01:13.917 --> 00:01:29.117
+The OSCdef keeps listening:
+the network plays the instrument
+
+10
+00:01:33.717 --> 00:01:38.967
+✓ sclang listens on 57120;
+the audio server on 57110
+
+11
+00:01:39.017 --> 00:01:41.867
+✓ OSCFunc.trace to look, OSCdef to respond
+
+12
+00:01:41.917 --> 00:01:45.750
+✓ Examples:
+08_Ejemplos_OSC/03_SuperCollider
+
+13
+00:01:46.900 --> 00:01:57.300
+Use it in week 5 · SuperCollider:
+the language, the server and OSC

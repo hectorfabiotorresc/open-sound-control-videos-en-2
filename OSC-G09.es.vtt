@@ -1,0 +1,96 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Logic Pro
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G09 · Guía · Logic Pro
+
+3
+00:00:27.400 --> 00:00:30.750
+1 · Cargar OSC Sonificador
+como instrumento AU
+
+4
+00:00:30.800 --> 00:00:34.950
+2 · Datos del clima por
+OSC al 9001: cuatro voces
+
+5
+00:00:35.000 --> 00:00:38.350
+3 · /tspm/mapeo/1 cambia
+lineal → escala → exp
+
+6
+00:00:38.400 --> 00:00:43.250
+4 · osc_a_midi.py:
+OSC → MMC por el bus IAC
+
+7
+00:00:47.000 --> 00:00:51.042
+Pista de instrumento →
+AU Instruments → TSPM
+
+8
+00:00:51.082 --> 00:00:54.700
+Universidad de Caldas → OSC Sonificador
+
+9
+00:00:55.500 --> 00:01:06.700
+El plugin escucha en el 9001 y
+reenvía su estado al monitor del 9002
+
+10
+00:01:07.500 --> 00:01:15.507
+Ocho filas por segundo;
+/tspm/mapeo/1 pasa de lineal a escala:
+
+11
+00:01:15.547 --> 00:01:19.700
+las voces caen en la pentatónica
+
+12
+00:01:20.500 --> 00:01:32.700
+Mapeo exponencial: el registro de
+cada voz y el log muestran el cambio
+
+13
+00:01:36.500 --> 00:01:56.200
+/tspm/daw/play y /tspm/daw/stop por OSC →
+osc_a_midi.py → MMC: Logic arranca y para
+
+14
+00:01:57.000 --> 00:02:08.670
+/tspm/daw/inicio envía
+MMC locate F0 7F 7F 06 44
+
+15
+00:02:08.710 --> 00:02:19.200
+06 01 21 00 00 00 00 F7:
+vuelve al compás 1
+
+16
+00:02:23.800 --> 00:02:28.250
+✓ Un plugin JUCE con OSC
+funciona en cualquier DAW AU
+
+17
+00:02:28.300 --> 00:02:32.350
+✓ Mapeo y escala se
+cambian en vivo por OSC
+
+18
+00:02:32.400 --> 00:02:36.450
+✓ OSC → MIDI (MMC) maneja
+el transporte de Logic
+
+19
+00:02:36.500 --> 00:02:40.333
+✓ Ejemplos: 08_Ejemplos_OSC/09_DAW
+
+20
+00:02:41.483 --> 00:02:51.883
+Úsala en la semana 12 ·
+El DAW como servidor OSC

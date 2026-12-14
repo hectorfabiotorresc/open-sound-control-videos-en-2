@@ -1,0 +1,168 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Time travels too
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P03 · A bundle that
+sounds on time and a namespace
+
+3
+00:00:18.418 --> 00:00:27.536
+In SuperCollider, a bundle with s.sendBundle(0.2,
+…) sounds 200 ms later, on time.
+
+4
+00:00:27.586 --> 00:00:35.137
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:35.187 --> 00:00:42.361
+First a project's namespace,
+and a pattern that walks it.
+
+6
+00:00:42.411 --> 00:00:48.550
+Your own namespace: 12
+addresses under /tspm/.
+
+7
+00:00:51.402 --> 00:00:59.038
+Write a pattern that reaches the frequency
+of voices a and b, and nothing else.
+
+8
+00:00:59.088 --> 00:01:07.739
+“What will be checked”: the
+grading criteria, before you start.
+
+9
+00:01:07.789 --> 00:01:15.349
+The pattern /tspm/synth/[ab]/freq: it
+must light up 2 addresses and no others.
+
+10
+00:01:15.399 --> 00:01:23.266
+Why it matters: A pattern that's too broad
+changes parameters you didn't want to
+
+11
+00:01:23.316 --> 00:01:27.402
+touch during the concert.
+
+12
+00:01:27.452 --> 00:01:35.313
+1 wildcard, write a
+pattern that reaches any
+
+13
+00:01:35.363 --> 00:01:39.842
+address ending in alpha, at any depth.
+
+14
+00:01:39.892 --> 00:01:46.983
+The pattern /tspm/*/*/alpha: it must
+light up 2 addresses and no others.
+
+15
+00:01:47.033 --> 00:01:55.035
+Why it matters: It lets you listen to
+an EEG band wherever it comes from.
+
+16
+00:01:55.085 --> 00:02:02.569
+In the message lab, switch to bundle
+mode and build one with at least 3 valid
+
+17
+00:02:02.619 --> 00:02:07.333
+messages and a forward timetag.
+
+18
+00:02:07.383 --> 00:02:13.248
+Bundle mode: several messages
+executed at the same time.
+
+19
+00:02:13.298 --> 00:02:20.315
+The timetag 500 ms ahead: the receiver
+holds it and plays it on time.
+
+20
+00:02:20.365 --> 00:02:28.381
+Why it matters: A chord (three notes) or
+a scene change must arrive whole and at
+
+21
+00:02:28.431 --> 00:02:31.128
+once.
+
+22
+00:02:31.178 --> 00:02:39.123
+The network has 8 ms delay and 6 ms jitter.
+Configure the network lab so that no
+
+23
+00:02:39.173 --> 00:02:43.032
+event sounds late.
+
+24
+00:02:43.082 --> 00:02:48.796
+Without bundles the pulse
+wobbles with network jitter.
+
+25
+00:02:48.846 --> 00:02:57.811
+Bundles with timetag and a lead
+longer than delay plus jitter.
+
+26
+00:02:57.861 --> 00:03:05.651
+Why it matters: Choosing the scheduling
+latency is a trade-off: too little sounds
+
+27
+00:03:05.701 --> 00:03:11.253
+late, too much feels sluggish to play.
+
+28
+00:03:11.303 --> 00:03:18.859
+A web page must send OSC to SuperCollider.
+Choose in the lab the transport the
+
+29
+00:03:18.909 --> 00:03:23.468
+browser can use.
+
+30
+00:03:23.518 --> 00:03:30.305
+A browser can't open UDP sockets:
+it speaks WebSocket to the bridge.
+
+31
+00:03:30.355 --> 00:03:36.510
+Why it matters: mjs, which
+forwards WebSocket ↔ UDP.
+
+32
+00:03:36.560 --> 00:03:44.888
+Design a project's namespace (at least 12
+/tspm/… addresses with documented types
+
+33
+00:03:44.938 --> 00:03:53.345
+and ranges) and leave the full
+space written in the addresses lab.
+
+34
+00:03:53.395 --> 00:04:00.279
+Your own namespace: 12
+addresses under /tspm/.
+
+35
+00:04:00.329 --> 00:04:08.490
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

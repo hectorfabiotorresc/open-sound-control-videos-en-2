@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+The invisible signal
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P01 · First message: Protokol,
+Pure Data and SuperCollider
+
+3
+00:00:18.000 --> 00:00:24.203
+First in the real software:
+Protokol listens on port 9002.
+
+4
+00:00:24.253 --> 00:00:33.986
+Python sends /tspm/synth/a/nota 440.0 0.5;
+Protokol shows the address, ,ff and the values.
+
+5
+00:00:34.036 --> 00:00:41.587
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+6
+00:00:41.637 --> 00:00:47.499
+Now the same message in
+the lab, byte by byte.
+
+7
+00:00:47.549 --> 00:00:54.485
+32 bytes: address (20), tag
+,ff (4) and two 4-byte floats.
+
+8
+00:00:54.535 --> 00:01:00.556
+Without the point, 440 is an
+integer: the tag becomes ,if.
+
+9
+00:01:00.606 --> 00:01:08.854
+A receiver expecting ,ff drops
+or misreads that message.
+
+10
+00:01:11.705 --> 00:01:19.573
+Build in the lab the message /tspm/synth/a/nota
+with a frequency and an amplitude,
+
+11
+00:01:19.623 --> 00:01:23.336
+both floats.
+
+12
+00:01:23.386 --> 00:01:32.027
+“What will be checked”: the
+grading criteria, before you start.
+
+13
+00:01:32.077 --> 00:01:38.704
+Address /tspm/synth/a/nota and
+arguments that give the tag ,ff.
+
+14
+00:01:38.754 --> 00:01:45.393
+The point decides the type: 440.0
+is a float (f), 7 is an int (i).
+
+15
+00:01:45.443 --> 00:01:53.307
+Why it matters: If you write 440 without
+a point you get an integer (,if) and a
+
+16
+00:01:53.357 --> 00:01:58.898
+receiver expecting ,ff
+drops or misreads it.
+
+17
+00:01:58.948 --> 00:02:03.046
+Where and when was OSC presented?
+
+18
+00:02:03.096 --> 00:02:10.804
+The answer: At CNMAT (UC Berkeley),
+by Wright and Freed, at the 1997 ICMC.
+
+19
+00:02:10.854 --> 00:02:18.335
+Why it matters: Knowing where it comes
+from helps you understand what it was
+
+20
+00:02:18.385 --> 00:02:24.769
+designed for: networked
+synthesis with high resolution.
+
+21
+00:02:24.819 --> 00:02:28.839
+0 controller (CC) take?
+
+22
+00:02:28.889 --> 00:02:32.603
+Work it out and type it: 128
+
+23
+00:02:32.653 --> 00:02:40.595
+Why it matters: A filter swept with 128
+steps sounds “stepped”; an OSC float32 does
+
+24
+00:02:40.645 --> 00:02:43.343
+not.
+
+25
+00:02:43.393 --> 00:02:49.413
+Order the steps to check that
+a message arrives correctly.
+
+26
+00:02:49.463 --> 00:02:55.015
+The steps are put in order
+with each row's ↑ arrows.
+
+27
+00:02:55.065 --> 00:03:03.007
+Why it matters: UDP gives no warning: if
+nobody is listening when you send, the
+
+28
+00:03:03.057 --> 00:03:07.523
+message is lost with no error.
+
+29
+00:03:07.573 --> 00:03:15.435
+Draw (on paper or in a diagram tool) your
+system's map: which programs send, which
+
+30
+00:03:15.485 --> 00:03:20.884
+receive and on which ports.
+
+31
+00:03:20.934 --> 00:03:27.563
+Address /tspm/synth/a/nota and
+arguments that give the tag ,ff.
+
+32
+00:03:27.613 --> 00:03:34.248
+The point decides the type: 440.0
+is a float (f), 7 is an int (i).
+
+33
+00:03:34.298 --> 00:03:42.466
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

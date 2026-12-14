@@ -1,0 +1,159 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+El tiempo dibujado
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P13 · Una partitura
+IanniX que toca SuperCollider
+
+3
+00:00:18.435 --> 00:00:28.154
+En IanniX: Archivo → abrir el guion .js; Transport
+→ Play envía a SuperCollider en el 57120.
+
+4
+00:00:28.204 --> 00:00:35.750
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:35.800 --> 00:00:40.744
+Dibujar el tiempo: dos
+curvas con su cursor.
+
+6
+00:00:40.794 --> 00:00:47.772
+Cada clic en el lienzo agrega
+un punto a la curva elegida.
+
+7
+00:00:47.822 --> 00:00:55.760
+Un cursor recorre la curva y envía
+/tspm/partitura/cursor/n con su posición.
+
+8
+00:00:55.810 --> 00:01:07.165
+La partitura dura 20 s: el tiempo
+se dibuja de izquierda a derecha.
+
+9
+00:01:10.017 --> 00:01:17.878
+En el laboratorio crea al menos 3 curvas,
+2 cursores y una duración de 30 s o más.
+
+10
+00:01:17.928 --> 00:01:26.568
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+11
+00:01:26.618 --> 00:01:33.058
+Cada clic en el lienzo agrega
+un punto a la curva elegida.
+
+12
+00:01:33.108 --> 00:01:41.052
+Un cursor recorre la curva y envía
+/tspm/partitura/cursor/n con su posición.
+
+13
+00:01:41.102 --> 00:01:53.560
+La partitura dura 30 s: el tiempo
+se dibuja de izquierda a derecha.
+
+14
+00:01:53.610 --> 00:02:01.630
+Por qué importa: Con dos cursores ya hay
+contrapunto; con tres curvas, material para
+
+15
+00:02:01.680 --> 00:02:05.147
+variar.
+
+16
+00:02:05.197 --> 00:02:13.215
+Tres cursores envían su mensaje cada 20
+ms. ¿Cuántos mensajes por segundo salen en
+
+17
+00:02:13.265 --> 00:02:15.285
+total?
+
+18
+00:02:15.335 --> 00:02:19.047
+Se calcula y se escribe: 150
+
+19
+00:02:19.097 --> 00:02:27.109
+Por qué importa: Si el receptor es lento
+o la red es Wi-Fi, conviene subir el
+
+20
+00:02:27.159 --> 00:02:30.779
+periodo a 30–50 ms.
+
+21
+00:02:30.829 --> 00:02:36.313
+Marca lo que es cierto
+sobre los objetos de IanniX.
+
+22
+00:02:36.363 --> 00:02:41.474
+Se marcan todas las
+correctas, y ninguna más.
+
+23
+00:02:41.524 --> 00:02:49.544
+Por qué importa: IanniX
+es un controlador: sin
+
+24
+00:02:49.594 --> 00:02:54.446
+un receptor (SC, Pd, DAW) no suena.
+
+25
+00:02:54.496 --> 00:03:01.671
+Ordena los pasos para que una partitura
+de IanniX suene en SuperCollider.
+
+26
+00:03:01.721 --> 00:03:07.278
+Se ordenan los pasos con
+las flechas ↑ de cada fila.
+
+27
+00:03:07.328 --> 00:03:15.794
+Por qué importa: Los mensajes que llegan
+antes de los OSCdef se pierden sin aviso.
+
+28
+00:03:15.844 --> 00:03:23.864
+Compón una partitura IanniX de 2–3 min
+con al menos 3 cursores y 6 curvas (y
+
+29
+00:03:23.914 --> 00:03:28.473
+triggers si quieres) que toque SC o Pd.
+
+30
+00:03:28.523 --> 00:03:34.911
+Cada clic en el lienzo agrega
+un punto a la curva elegida.
+
+31
+00:03:34.961 --> 00:03:46.913
+Un cursor recorre la curva y envía
+/tspm/partitura/cursor/n con su posición.
+
+32
+00:03:46.963 --> 00:03:59.438
+La partitura dura 120 s: el tiempo
+se dibuja de izquierda a derecha.
+
+33
+00:03:59.488 --> 00:04:07.661
+✔ Lo medible lo revisa la plataforma;
+la defensa y la calidad, tu docente.

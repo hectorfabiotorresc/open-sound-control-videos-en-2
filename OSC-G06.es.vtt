@@ -1,0 +1,51 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+JUCE
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G06 · Guía · JUCE y CMake
+
+3
+00:00:27.400 --> 00:00:30.750
+1 · juce_osc: OSCReceiver
+en el hilo de mensajes
+
+4
+00:00:30.800 --> 00:00:34.150
+2 · Parámetros atómicos
+hacia el hilo de audio
+
+5
+00:00:34.200 --> 00:00:40.250
+3 · La app, el AU y el VST3
+salen del mismo CMakeLists
+
+6
+00:00:44.000 --> 00:00:54.200
+OSC Sonificador escucha en el 9001:
+cada fila del CSV mueve sus parámetros
+
+7
+00:00:58.000 --> 00:01:09.200
+El sonido sale del hilo de
+audio; la red nunca lo bloquea
+
+8
+00:01:13.800 --> 00:01:17.050
+✓ cmake -B build && cmake --build build
+
+9
+00:01:17.100 --> 00:01:19.650
+✓ OSCReceiver → atómicos → processBlock
+
+10
+00:01:19.700 --> 00:01:23.542
+✓ Ejemplos: 08_Ejemplos_OSC/05_CPP_y_JUCE
+
+11
+00:01:24.692 --> 00:01:35.092
+Úsala en la semana 7 · OSC
+en C++: del byte al objeto

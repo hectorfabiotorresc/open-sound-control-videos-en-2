@@ -1,0 +1,148 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.600
+OSC-INS0 · Bienvenida y
+cómo funciona el curso
+
+2
+00:00:07.500 --> 00:00:12.208
+Hola, y bienvenidos a Open Sound Control:
+comunicación, sonificación e interacción.
+
+3
+00:00:13.208 --> 00:00:17.982
+En este curso van a aprender el idioma
+que permite que el software musical,
+
+4
+00:00:18.022 --> 00:00:20.934
+los dispositivos y los
+medios hablen entre sí.
+
+5
+00:00:20.974 --> 00:00:23.758
+Nació en Berkeley en
+1997 y hoy conecta Pure
+
+6
+00:00:23.798 --> 00:00:26.197
+Data, SuperCollider, Sonic Pi, Python,
+
+7
+00:00:26.237 --> 00:00:31.138
+plugins de JUCE, Ableton, Ardour, Logic
+Pro (con un plugin o un puente MIDI),
+
+8
+00:00:31.178 --> 00:00:33.321
+IanniX, Blender, Unity, teléfonos,
+
+9
+00:00:33.361 --> 00:00:37.083
+microcontroladores y hasta
+interfaces cerebro-computadora.
+
+10
+00:00:38.083 --> 00:00:41.967
+Pero este no es solo un
+curso de conectar programas.
+
+11
+00:00:42.007 --> 00:00:47.627
+Nuestra pregunta central es: ¿cómo
+convertimos datos en sonido con sentido?
+
+12
+00:00:47.667 --> 00:00:52.533
+El mismo flujo de datos —el clima
+de una ciudad, el movimiento de
+
+13
+00:00:52.573 --> 00:00:57.589
+la mano, el ritmo de las ondas
+cerebrales, los eventos de un juego—
+
+14
+00:00:57.629 --> 00:01:02.117
+puede sonar de maneras muy
+distintas según cómo lo mapeemos.
+
+15
+00:01:02.157 --> 00:01:07.666
+Ustedes van a diseñar esos mapeos,
+compararlos y defender sus decisiones.
+
+16
+00:01:08.667 --> 00:01:10.970
+Cada semana sigue el mismo camino.
+
+17
+00:01:11.010 --> 00:01:13.795
+Vean la explicación animada y los videos.
+
+18
+00:01:13.835 --> 00:01:19.032
+Pruébenlo en el laboratorio de nuestra
+plataforma web y en el software real,
+
+19
+00:01:19.072 --> 00:01:21.582
+con los ejemplos de código del curso.
+
+20
+00:01:21.622 --> 00:01:23.305
+Resuelvan los ejercicios,
+
+21
+00:01:23.345 --> 00:01:27.439
+que se corrigen al instante y
+dicen exactamente qué revisan.
+
+22
+00:01:27.479 --> 00:01:29.851
+Produzcan el producto de la semana.
+
+23
+00:01:29.891 --> 00:01:33.750
+Y compártanlo en el foro y
+en nuestro encuentro en vivo.
+
+24
+00:01:34.750 --> 00:01:39.011
+Una herramienta que usarán desde
+el primer día es el puente.
+
+25
+00:01:39.051 --> 00:01:43.885
+Un navegador no puede enviar OSC
+directamente, así que ejecutamos un
+
+26
+00:01:43.925 --> 00:01:48.401
+pequeño programa que conecta la
+plataforma web con la red real.
+
+27
+00:01:48.441 --> 00:01:51.667
+Instálenlo esta semana;
+lo probaremos juntos.
+
+28
+00:01:52.667 --> 00:01:56.943
+Algunas semanas usan datos
+personales: sensores, cámaras, EEG.
+
+29
+00:01:56.983 --> 00:02:00.771
+Participar con sus propios
+datos siempre es voluntario;
+
+30
+00:02:00.811 --> 00:02:04.292
+hay un simulador para todo
+y nunca afecta la nota.
+
+31
+00:02:05.292 --> 00:02:09.292
+Empecemos. Nos vemos en la Unidad 1.

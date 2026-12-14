@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Pure Data
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G02 · Guía · Pure Data
+
+3
+00:00:27.400 --> 00:00:31.150
+1 · [netreceive -u -b
+9000] abre el puerto UDP
+
+4
+00:00:31.200 --> 00:00:34.550
+2 · [oscparse] convierte
+los bytes en una lista
+
+5
+00:00:34.600 --> 00:00:37.950
+3 · [route] separa el
+espacio de nombres /tspm
+
+6
+00:00:38.000 --> 00:00:43.667
+4 · Un sonificador de 3 canales
+que suena con datos reales
+
+7
+00:00:47.417 --> 00:00:52.258
+El receptor básico:
+netreceive → oscparse → route;
+
+8
+00:00:52.298 --> 00:00:55.617
+la ventana Pd imprime cada mensaje
+
+9
+00:00:56.417 --> 00:01:05.617
+Un dato senoidal llega a /tspm/datos:
+cada línea de la consola es un mensaje
+
+10
+00:01:06.417 --> 00:01:14.617
+El emisor: [oscformat] arma el
+mensaje y [netsend -u -b] lo envía
+
+11
+00:01:18.417 --> 00:01:30.117
+El sonificador: el CSV del clima entra
+por el 9000 y se reparte en tres voces
+
+12
+00:01:30.917 --> 00:01:42.617
+Mismos datos, otro mapeo:
+/tspm/mapeo/1 cambia el resultado sonoro
+
+13
+00:01:47.217 --> 00:01:51.667
+✓ netreceive -u -b + oscparse:
+los bytes OSC como lista
+
+14
+00:01:51.717 --> 00:01:54.967
+✓ route separa por
+dirección, nivel por nivel
+
+15
+00:01:55.017 --> 00:01:57.867
+✓ oscformat + netsend: Pd también envía
+
+16
+00:01:57.917 --> 00:02:01.750
+✓ Ejemplos: 08_Ejemplos_OSC/02_PureData
+
+17
+00:02:02.900 --> 00:02:13.300
+Úsala en la semana 4 · Sonificar:
+del dato al parámetro

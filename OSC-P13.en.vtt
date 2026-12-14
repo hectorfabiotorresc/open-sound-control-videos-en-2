@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Drawn time
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P13 · An IanniX score
+that plays SuperCollider
+
+3
+00:00:18.435 --> 00:00:28.154
+In IanniX: File → open the .js script; Transport
+→ Play sends to SuperCollider on 57120.
+
+4
+00:00:28.204 --> 00:00:35.750
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:35.800 --> 00:00:40.744
+Drawing time: two curves
+with their cursor.
+
+6
+00:00:40.794 --> 00:00:47.772
+Each click on the canvas adds
+a point to the selected curve.
+
+7
+00:00:47.822 --> 00:00:55.760
+A cursor runs along the curve and sends
+/tspm/partitura/cursor/n with its position.
+
+8
+00:00:55.810 --> 00:01:07.165
+The score lasts 20 s: time
+is drawn from left to right.
+
+9
+00:01:10.017 --> 00:01:17.878
+In the lab create at least 3 curves, 2
+cursors and a duration of 30 s or more.
+
+10
+00:01:17.928 --> 00:01:26.568
+“What will be checked”: the
+grading criteria, before you start.
+
+11
+00:01:26.618 --> 00:01:33.058
+Each click on the canvas adds
+a point to the selected curve.
+
+12
+00:01:33.108 --> 00:01:41.052
+A cursor runs along the curve and sends
+/tspm/partitura/cursor/n with its position.
+
+13
+00:01:41.102 --> 00:01:53.560
+The score lasts 30 s: time
+is drawn from left to right.
+
+14
+00:01:53.610 --> 00:02:01.630
+Why it matters: With two cursors there's
+already counterpoint; with three curves,
+
+15
+00:02:01.680 --> 00:02:05.147
+material to vary.
+
+16
+00:02:05.197 --> 00:02:13.215
+Three cursors send their message every 20
+ms. How many messages per second go out in
+
+17
+00:02:13.265 --> 00:02:15.285
+total?
+
+18
+00:02:15.335 --> 00:02:19.047
+Work it out and type it: 150
+
+19
+00:02:19.097 --> 00:02:27.109
+Why it matters: If the receiver is slow or
+the network is Wi-Fi, raise the period to
+
+20
+00:02:27.159 --> 00:02:30.779
+30–50 ms.
+
+21
+00:02:30.829 --> 00:02:36.313
+Mark what is true about IanniX objects.
+
+22
+00:02:36.363 --> 00:02:41.474
+Tick every correct
+answer, and nothing else.
+
+23
+00:02:41.524 --> 00:02:49.544
+Why it matters: IanniX is a controller:
+without a receiver (SC, Pd, DAW) it makes no
+
+24
+00:02:49.594 --> 00:02:54.446
+sound.
+
+25
+00:02:54.496 --> 00:03:01.671
+Order the steps for an IanniX
+score to sound in SuperCollider.
+
+26
+00:03:01.721 --> 00:03:07.278
+The steps are put in order
+with each row's ↑ arrows.
+
+27
+00:03:07.328 --> 00:03:15.794
+Why it matters: Messages that arrive
+before the OSCdefs are lost silently.
+
+28
+00:03:15.844 --> 00:03:23.864
+Compose a 2–3 min IanniX score with at least
+3 cursors and 6 curves (and triggers if
+
+29
+00:03:23.914 --> 00:03:28.473
+you like) that plays SC or Pd.
+
+30
+00:03:28.523 --> 00:03:34.911
+Each click on the canvas adds
+a point to the selected curve.
+
+31
+00:03:34.961 --> 00:03:46.913
+A cursor runs along the curve and sends
+/tspm/partitura/cursor/n with its position.
+
+32
+00:03:46.963 --> 00:03:59.438
+The score lasts 120 s: time
+is drawn from left to right.
+
+33
+00:03:59.488 --> 00:04:07.661
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

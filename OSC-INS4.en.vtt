@@ -1,0 +1,66 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.600
+OSC-INS4 · Unit 4 · Devices,
+sensors and biosignals
+
+2
+00:00:07.500 --> 00:00:11.500
+Unit 4 takes OSC out of the computer.
+
+3
+00:00:12.500 --> 00:00:17.330
+In week 10 you'll design your own
+control surface and connect a sensor:
+
+4
+00:00:17.370 --> 00:00:19.868
+your phone's accelerometer, an ESP32,
+
+5
+00:00:19.908 --> 00:00:23.161
+or your hands through the
+camera with MediaPipe.
+
+6
+00:00:23.201 --> 00:00:28.208
+You'll learn to calibrate, to filter,
+and to send fewer, better messages.
+
+7
+00:00:29.208 --> 00:00:31.647
+In week 11 we listen to the brain.
+
+8
+00:00:31.687 --> 00:00:36.970
+We'll look at EEG honestly: what the
+bands are, what artefacts look like,
+
+9
+00:00:37.010 --> 00:00:38.793
+and what we cannot claim.
+
+10
+00:00:38.833 --> 00:00:42.585
+Attention and relaxation
+indices are heuristics, not
+
+11
+00:00:42.625 --> 00:00:46.125
+measurements of the mind,
+and never a diagnosis.
+
+12
+00:00:47.125 --> 00:00:49.036
+Biometric data are sensitive.
+
+13
+00:00:49.076 --> 00:00:54.485
+In our ethics session we'll discuss real
+cases and sign the course data protocol.
+
+14
+00:00:54.525 --> 00:00:59.167
+Using your own EEG is voluntary;
+the simulator covers every exercise.

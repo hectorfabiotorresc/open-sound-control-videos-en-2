@@ -1,0 +1,145 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Los datos quieren sonar
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P04 · Un sonificador
+de 3 canales en Pure Data
+
+3
+00:00:18.431 --> 00:00:27.545
+El patch de Pd recibe en el puerto 9000 y
+reparte /tspm/synth/a/* a tres parámetros.
+
+4
+00:00:27.595 --> 00:00:35.148
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:35.198 --> 00:00:45.217
+El clima de Manizales, tal como
+suena con el mapeo de partida.
+
+6
+00:00:48.068 --> 00:00:56.011
+Guarda en el diseñador al menos 2
+configuraciones de mapeo distintas que, entre
+
+7
+00:00:56.061 --> 00:01:01.233
+ambas, controlen frecuencia
+y corte del filtro.
+
+8
+00:01:01.283 --> 00:01:09.927
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+9
+00:01:09.977 --> 00:01:25.666
+Mapeo «smooth»: cada regla lleva un
+canal a un parámetro con una curva.
+
+10
+00:01:25.716 --> 00:01:42.707
+Mapeo «bright»: el mismo
+dato, otra curva (exp).
+
+11
+00:01:42.757 --> 00:01:50.624
+Por qué importa: Comparar dos mapeos del
+mismo dato es la forma más directa de oír
+
+12
+00:01:50.674 --> 00:01:55.215
+qué decide el diseñador.
+
+13
+00:01:55.265 --> 00:02:02.978
+Guarda configuraciones que usen, entre
+todas, la curva lineal y la exponencial.
+
+14
+00:02:03.028 --> 00:02:18.546
+Mapeo «smooth»: cada regla lleva un
+canal a un parámetro con una curva.
+
+15
+00:02:18.596 --> 00:02:35.637
+Mapeo «bright»: el mismo
+dato, otra curva (exp).
+
+16
+00:02:35.687 --> 00:02:43.924
+Por qué importa: Escuchar ambas con la
+misma serie entrena el oído para elegir.
+
+17
+00:02:43.974 --> 00:02:51.687
+Con el mapeo exponencial de frecuencia
+del curso (40 a 4000 Hz), ¿qué frecuencia
+
+18
+00:02:51.737 --> 00:02:55.142
+corresponde al dato 0,5?
+
+19
+00:02:55.192 --> 00:02:58.899
+Se calcula y se escribe: 400
+
+20
+00:02:58.949 --> 00:03:06.740
+Por qué importa: En lineal sería 2020
+Hz: casi todo el recorrido se iría en los
+
+21
+00:03:06.790 --> 00:03:09.796
+agudos.
+
+22
+00:03:09.846 --> 00:03:17.401
+Ordena los objetos de Pd para recibir
+/tspm/synth/a/freq y sonarlo sin clics.
+
+23
+00:03:17.451 --> 00:03:23.009
+Se ordenan los pasos con
+las flechas ↑ de cada fila.
+
+24
+00:03:23.059 --> 00:03:31.075
+Por qué importa: Sin [list trim], [route]
+recibe el selector «list» y no encuentra
+
+25
+00:03:31.125 --> 00:03:33.817
+«tspm».
+
+26
+00:03:33.867 --> 00:03:41.810
+Construye (o adapta el del curso) un patch
+de Pd que reciba tres canales de datos y
+
+27
+00:03:41.860 --> 00:03:48.266
+los sonifique con dos mapeos
+distintos, conmutables por OSC.
+
+28
+00:03:48.316 --> 00:04:08.140
+Mapeo «smooth»: cada regla lleva un
+canal a un parámetro con una curva.
+
+29
+00:04:08.190 --> 00:04:28.465
+Mapeo «bright»: el mismo
+dato, otra curva (exp).
+
+30
+00:04:28.515 --> 00:04:36.688
+✔ Lo medible lo revisa la plataforma;
+la defensa y la calidad, tu docente.

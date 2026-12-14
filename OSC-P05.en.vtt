@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+A server that sings
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P05 · A smooth and a granular
+sonification of the same stream
+
+3
+00:00:18.393 --> 00:00:28.727
+In SC: SynthDef, then OSCdef on /tspm/synth/a/freq;
+the post window shows every incoming message.
+
+4
+00:00:28.777 --> 00:00:36.329
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:36.379 --> 00:00:48.045
+The same data series as in
+week 4, now for SuperCollider.
+
+6
+00:00:50.896 --> 00:00:58.909
+Save configurations that use, among them,
+the exponential and the granular mappings.
+
+7
+00:00:58.959 --> 00:01:07.609
+“What will be checked”: the
+grading criteria, before you start.
+
+8
+00:01:07.659 --> 00:01:25.232
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+9
+00:01:25.282 --> 00:01:42.508
+Mapping “bright”: the same
+data, another curve (granular).
+
+10
+00:01:42.558 --> 00:01:51.027
+Why it matters: It's the basis of the
+product: the same stream, two sound results.
+
+11
+00:01:51.077 --> 00:01:58.791
+With the course smoothing, fc = 5 Hz and
+100 updates per second, what is k = 1 −
+
+12
+00:01:58.841 --> 00:02:03.930
+e^(−2π·fc/rate)? (three decimals)
+
+13
+00:02:03.980 --> 00:02:07.923
+Work it out and type it: 0.2696
+
+14
+00:02:07.973 --> 00:02:15.993
+Why it matters: k depends on the rate: if
+you double the rate without recomputing k,
+
+15
+00:02:16.043 --> 00:02:20.578
+the smoothing gets faster.
+
+16
+00:02:20.628 --> 00:02:25.187
+latency and bundles in SuperCollider.
+
+17
+00:02:25.237 --> 00:02:30.254
+Tick every correct
+answer, and nothing else.
+
+18
+00:02:30.304 --> 00:02:38.245
+Why it matters: scsynth runs a late bundle
+immediately and warns “late”: it doesn't
+
+19
+00:02:38.295 --> 00:02:41.146
+drop it.
+
+20
+00:02:41.196 --> 00:02:47.825
+Order the steps so an external
+stream sounds in SuperCollider.
+
+21
+00:02:47.875 --> 00:02:53.431
+The steps are put in order
+with each row's ↑ arrows.
+
+22
+00:02:53.481 --> 00:03:01.565
+Why it matters: set before ~voz
+exists, every message raises an error.
+
+23
+00:03:01.615 --> 00:03:09.708
+Write a SynthDef and the OSCdefs that sonify
+a data stream, in two versions: “smooth”
+
+24
+00:03:09.758 --> 00:03:17.780
+(continuous voice with Lag) and “granular”
+(a cloud whose density follows the data).
+
+25
+00:03:17.830 --> 00:03:33.308
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+26
+00:03:33.358 --> 00:03:50.336
+Mapping “bright”: the same
+data, another curve (granular).
+
+27
+00:03:50.386 --> 00:03:58.549
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

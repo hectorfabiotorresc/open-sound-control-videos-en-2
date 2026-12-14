@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+La señal invisible
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P01 · Primer mensaje:
+Protokol, Pure Data y SuperCollider
+
+3
+00:00:18.000 --> 00:00:24.203
+Primero en el software real:
+Protokol escucha en el puerto 9002.
+
+4
+00:00:24.253 --> 00:00:33.986
+Python envía /tspm/synth/a/nota 440.0 0.5;
+Protokol muestra la dirección, ,ff y los valores.
+
+5
+00:00:34.036 --> 00:00:41.587
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+6
+00:00:41.637 --> 00:00:47.499
+Ahora el mismo mensaje en el
+laboratorio, byte por byte.
+
+7
+00:00:47.549 --> 00:00:54.485
+32 bytes: dirección (20), etiqueta
+,ff (4) y dos float de 4 bytes.
+
+8
+00:00:54.535 --> 00:01:00.556
+Sin el punto, 440 es un
+entero: la etiqueta pasa a ,if.
+
+9
+00:01:00.606 --> 00:01:08.854
+Un receptor que espera ,ff
+descarta o lee mal ese mensaje.
+
+10
+00:01:11.705 --> 00:01:19.573
+Arma en el laboratorio el mensaje
+/tspm/synth/a/nota con una frecuencia y una
+
+11
+00:01:19.623 --> 00:01:23.336
+amplitud, las dos flotantes.
+
+12
+00:01:23.386 --> 00:01:32.027
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+13
+00:01:32.077 --> 00:01:38.704
+Dirección /tspm/synth/a/nota y
+argumentos que den la etiqueta ,ff.
+
+14
+00:01:38.754 --> 00:01:45.393
+El punto decide el tipo: 440.0
+es float (f), 7 es int (i).
+
+15
+00:01:45.443 --> 00:01:53.307
+Por qué importa: Si escribes 440 sin punto,
+sale un entero (,if) y un receptor que
+
+16
+00:01:53.357 --> 00:01:58.898
+espera ,ff lo descarta o lo lee mal.
+
+17
+00:01:58.948 --> 00:02:03.046
+¿Dónde y cuándo se presentó OSC?
+
+18
+00:02:03.096 --> 00:02:10.804
+La respuesta: En el CNMAT (UC Berkeley),
+por Wright y Freed, en el ICMC de 1997.
+
+19
+00:02:10.854 --> 00:02:18.335
+Por qué importa: Saber de dónde viene
+ayuda a entender para qué fue diseñado:
+
+20
+00:02:18.385 --> 00:02:24.769
+síntesis en red con alta resolución.
+
+21
+00:02:24.819 --> 00:02:28.839
+0 (CC) de un solo byte de datos?
+
+22
+00:02:28.889 --> 00:02:32.603
+Se calcula y se escribe: 128
+
+23
+00:02:32.653 --> 00:02:40.595
+Por qué importa: Un filtro barrido con 128
+pasos se oye «escalonado»; un float32 de
+
+24
+00:02:40.645 --> 00:02:43.343
+OSC no.
+
+25
+00:02:43.393 --> 00:02:49.413
+Ordena los pasos para comprobar
+que un mensaje llega bien.
+
+26
+00:02:49.463 --> 00:02:55.015
+Se ordenan los pasos con
+las flechas ↑ de cada fila.
+
+27
+00:02:55.065 --> 00:03:03.007
+Por qué importa: UDP no avisa: si nadie
+escucha cuando envías, el mensaje se pierde
+
+28
+00:03:03.057 --> 00:03:07.523
+sin error.
+
+29
+00:03:07.573 --> 00:03:15.435
+Dibuja (en papel o en una herramienta
+de diagramas) el mapa de tu sistema: qué
+
+30
+00:03:15.485 --> 00:03:20.884
+programas envían, cuáles
+reciben y en qué puertos.
+
+31
+00:03:20.934 --> 00:03:27.563
+Dirección /tspm/synth/a/nota y
+argumentos que den la etiqueta ,ff.
+
+32
+00:03:27.613 --> 00:03:34.248
+El punto decide el tipo: 440.0
+es float (f), 7 es int (i).
+
+33
+00:03:34.298 --> 00:03:42.466
+✔ Lo medible lo revisa la plataforma;
+la defensa y la calidad, tu docente.

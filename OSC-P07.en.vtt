@@ -1,0 +1,155 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+From byte to object
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P07 · Building and
+testing the JUCE app
+
+3
+00:00:18.432 --> 00:00:26.999
+CMake builds the app; oscx escuchar
+9001 shows the reply JUCE sends.
+
+4
+00:00:27.049 --> 00:00:34.602
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:34.652 --> 00:00:42.049
+The messages the app must understand,
+built here to compare their bytes.
+
+6
+00:00:42.099 --> 00:00:48.427
+Address /tspm/juce/freq and
+arguments that give the tag ,f.
+
+7
+00:00:48.477 --> 00:00:55.307
+The point decides the type: 440.0
+is a float (f), 7 is an int (i).
+
+8
+00:00:58.159 --> 00:01:05.641
+Build the message your
+app uses to answer a
+
+9
+00:01:05.691 --> 00:01:10.097
+ping (the same integer that arrived).
+
+10
+00:01:10.147 --> 00:01:18.823
+“What will be checked”: the
+grading criteria, before you start.
+
+11
+00:01:18.873 --> 00:01:24.818
+Address /tspm/pong and
+arguments that give the tag ,i.
+
+12
+00:01:24.868 --> 00:01:31.497
+The point decides the type: 440.0
+is a float (f), 7 is an int (i).
+
+13
+00:01:31.547 --> 00:01:39.101
+Why it matters: If you reply with a
+float, the meter doesn't recognize its own
+
+14
+00:01:39.151 --> 00:01:44.157
+number.
+
+15
+00:01:44.207 --> 00:01:50.145
+Write by hand the bytes of
+/tspm/ping with the integer 7.
+
+16
+00:01:50.195 --> 00:01:56.292
+First the message /tspm/ping
+7: its bytes appear below.
+
+17
+00:01:56.342 --> 00:02:03.575
+Now by hand: each block is 4
+bytes; the padding is zeros.
+
+18
+00:02:03.625 --> 00:02:11.253
+Why it matters: It's what you'll see in
+the debugger when the ping doesn't come
+
+19
+00:02:11.303 --> 00:02:16.154
+back.
+
+20
+00:02:16.204 --> 00:02:24.072
+You want to update a UI label with each
+message. Which listener do you use?
+
+21
+00:02:24.122 --> 00:02:30.982
+The answer:
+OSCReceiver::Listener<OSCReceiver::MessageLoopCallback>
+
+22
+00:02:31.032 --> 00:02:38.666
+Why it matters: Touching the UI from
+another thread causes intermittent,
+
+23
+00:02:38.716 --> 00:02:42.643
+hard-to-find crashes.
+
+24
+00:02:42.693 --> 00:02:48.866
+Order the steps to send a
+message with juce::OSCSender.
+
+25
+00:02:48.916 --> 00:02:54.475
+The steps are put in order
+with each row's ↑ arrows.
+
+26
+00:02:54.525 --> 00:03:02.316
+Why it matters: connect only prepares the
+UDP socket: it's done once, not before
+
+27
+00:03:02.366 --> 00:03:05.365
+every send.
+
+28
+00:03:05.415 --> 00:03:13.743
+Build a JUCE app that sends a voice's frequency
+from a slider, receives /tspm/synth/… on
+
+29
+00:03:13.793 --> 00:03:22.276
+port 9001 (accepting float and int),
+answers /tspm/pong and shows what arrives.
+
+30
+00:03:22.326 --> 00:03:28.885
+Address /tspm/synth/a/freq and
+arguments that give the tag ,f.
+
+31
+00:03:28.935 --> 00:03:35.565
+The point decides the type: 440.0
+is a float (f), 7 is an int (i).
+
+32
+00:03:35.615 --> 00:03:43.778
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

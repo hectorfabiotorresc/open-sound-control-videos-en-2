@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Mind Monitor
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G08 · Guide · BCI:
+Mind Monitor and OpenBCI
+
+3
+00:00:27.400 --> 00:00:30.350
+1 · /muse/elements/*_absolute
+arrives in Bels, four electrodes
+
+4
+00:00:30.400 --> 00:00:33.350
+2 · puente_bci.py normalises to
+/tspm/bci/banda/* and attention/relaxation
+
+5
+00:00:33.400 --> 00:00:39.458
+3 · What the signal lets us
+claim and what it does not
+
+6
+00:00:43.208 --> 00:00:56.408
+SIMULATION board: raw bands on the
+left, relative power on the right
+
+7
+00:01:00.208 --> 00:01:06.902
+The simulated states change:
+
+8
+00:01:06.942 --> 00:01:20.408
+the bridge delivers /tspm/bci
+bundles to the sound scene
+
+9
+00:01:25.008 --> 00:01:29.058
+✓ Simulated data: never
+presented as a person's
+
+10
+00:01:29.108 --> 00:01:32.358
+✓ OpenBCI GUI:
+Networking → OSC, port 12345
+
+11
+00:01:32.408 --> 00:01:37.375
+✓ AI and data rules: consent and anonymity
+
+12
+00:01:38.525 --> 00:01:48.925
+Use it in week 11 · Listening to
+the brain: EEG, bands and ethics

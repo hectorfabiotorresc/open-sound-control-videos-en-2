@@ -1,0 +1,72 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.600
+OSC-INS3 · Unidad 3 · C++ y JUCE
+
+2
+00:00:07.500 --> 00:00:11.500
+En la Unidad 3 construyen
+herramientas profesionales.
+
+3
+00:00:12.500 --> 00:00:15.414
+Primero compilarán el
+núcleo C++ del curso:
+
+4
+00:00:15.454 --> 00:00:19.054
+una pequeña biblioteca que
+codifica y decodifica OSC,
+
+5
+00:00:19.094 --> 00:00:21.801
+con pruebas que explican lo que revisan.
+
+6
+00:00:21.841 --> 00:00:25.304
+Luego harán una aplicación
+JUCE que envía y recibe.
+
+7
+00:00:25.344 --> 00:00:30.593
+En la semana 9, después del parcial,
+eso crece hasta convertirse en un plugin
+
+8
+00:00:30.633 --> 00:00:35.167
+—el OSC Sonificador— que funciona
+dentro de Logic Pro o de Ardour.
+
+9
+00:00:36.167 --> 00:00:39.012
+La gran lección aquí es sobre los hilos.
+
+10
+00:00:39.052 --> 00:00:41.609
+El hilo de audio nunca debe esperar.
+
+11
+00:00:41.649 --> 00:00:47.235
+Los mensajes llegan por otro hilo y los
+pasamos de forma segura, sin bloqueos.
+
+12
+00:00:47.275 --> 00:00:51.459
+Si esto queda bien, su plugin
+será sólido en el escenario.
+
+13
+00:00:52.458 --> 00:00:56.824
+Instalen JUCE, CMake y su
+compilador antes de la semana 7.
+
+14
+00:00:56.864 --> 00:01:01.002
+Si se traban, traigan el
+mensaje de error al encuentro:
+
+15
+00:01:01.042 --> 00:01:04.916
+compilar es una habilidad
+y la aprenderemos juntos.

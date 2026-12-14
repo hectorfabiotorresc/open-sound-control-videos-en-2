@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+The mind as a signal
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P11 · Sonifying simulated and real EEG
+
+3
+00:00:18.422 --> 00:00:28.453
+Mind Monitor (Muse) sends /muse/elements/alpha_absolute…
+to port 5000; the bridge translates it.
+
+4
+00:00:28.503 --> 00:00:36.054
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:36.104 --> 00:00:44.101
+No headset: the simulator, in the
+“relaxed” state, and how it sounds.
+
+6
+00:00:46.952 --> 00:00:54.587
+Configure the lab so the recording is
+classified as “focused” (concentrado).
+
+7
+00:00:54.637 --> 00:01:03.294
+“What will be checked”: the
+grading criteria, before you start.
+
+8
+00:01:03.344 --> 00:01:09.666
+The simulator in the “focused”
+state: beta rises, alpha drops.
+
+9
+00:01:09.716 --> 00:01:17.198
+Why it matters: Before sonifying, you must
+
+10
+00:01:17.248 --> 00:01:22.102
+recognize the state in the numbers.
+
+11
+00:01:22.152 --> 00:01:28.019
+Assign at least 3 bands to
+different sound parameters.
+
+12
+00:01:28.069 --> 00:01:44.788
+Three bands to three distinct
+parameters: alpha, beta and theta.
+
+13
+00:01:44.838 --> 00:01:52.702
+Why it matters: Two bands on the same
+parameter cancel each other out and can't be
+
+14
+00:01:52.752 --> 00:01:55.753
+told apart.
+
+15
+00:01:55.803 --> 00:02:02.824
+Complete the protocol in the lab: consent,
+
+16
+00:02:02.874 --> 00:02:07.126
+anonymization, storage and purpose.
+
+17
+00:02:07.176 --> 00:02:14.659
+Each field with at least one concrete
+sentence: who, what, where, how long.
+
+18
+00:02:14.709 --> 00:02:23.177
+Why it matters: Without a protocol nobody
+is recorded: it's a product requirement.
+
+19
+00:02:23.227 --> 00:02:31.017
+1. What is the course's
+
+20
+00:02:31.067 --> 00:02:34.084
+attention index?
+
+21
+00:02:34.134 --> 00:02:37.847
+Work it out and type it: 0.5
+
+22
+00:02:37.897 --> 00:02:45.688
+Why it matters: r/(1 +
+r) brings an unbounded
+
+23
+00:02:45.738 --> 00:02:50.664
+ratio to 0–1, ready for any mapping.
+
+24
+00:02:50.714 --> 00:02:58.658
+Sonify EEG bands (a real recording with
+signed consent, or simulated) with at least
+
+25
+00:02:58.708 --> 00:03:06.112
+3 bands on different parameters
+and one artifact as a trigger.
+
+26
+00:03:06.162 --> 00:03:21.011
+Three bands to three distinct
+parameters: alpha, beta and theta.
+
+27
+00:03:21.061 --> 00:03:28.544
+Each field with at least one concrete
+sentence: who, what, where, how long.
+
+28
+00:03:28.594 --> 00:03:36.758
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

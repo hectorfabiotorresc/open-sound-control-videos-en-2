@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+A mitad del camino
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P08 · Cómo se entrega el parcial
+
+3
+00:00:18.433 --> 00:00:28.618
+La entrega: el CSV, el patch o el código, las dos
+versiones y un video corto de la cadena sonando.
+
+4
+00:00:28.668 --> 00:00:36.219
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:36.269 --> 00:00:45.336
+El ensayo: un conjunto cargado y
+escuchado antes de enviarlo a Pd o SC.
+
+6
+00:00:48.189 --> 00:00:56.133
+Carga en el reproductor el conjunto que
+vas a usar: al menos 150 filas y 3 columnas
+
+7
+00:00:56.183 --> 00:00:58.502
+numéricas.
+
+8
+00:00:58.552 --> 00:01:07.225
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+9
+00:01:07.275 --> 00:01:13.135
+Un CSV propio: una fila por
+momento, columnas numéricas.
+
+10
+00:01:13.185 --> 00:01:20.731
+Por qué importa: Con 150 filas a
+2–3 filas/s tienes 60 s de material.
+
+11
+00:01:20.781 --> 00:01:28.802
+Guarda en el diseñador tus dos versiones
+del parcial: configuraciones distintas que,
+
+12
+00:01:28.852 --> 00:01:34.566
+entre ambas, controlen
+frecuencia, corte y amplitud.
+
+13
+00:01:34.616 --> 00:01:53.940
+Mapeo «smooth»: cada regla lleva un
+canal a un parámetro con una curva.
+
+14
+00:01:53.990 --> 00:02:13.612
+Mapeo «bright»: el mismo
+dato, otra curva (exp).
+
+15
+00:02:13.662 --> 00:02:21.598
+Por qué importa: Si las dos versiones
+solo cambian el timbre, no responden la
+
+16
+00:02:21.648 --> 00:02:25.654
+pregunta de dos maneras.
+
+17
+00:02:25.704 --> 00:02:31.948
+Reproduce tu conjunto a una tasa
+de 2 a 10 filas por segundo.
+
+18
+00:02:31.998 --> 00:02:38.011
+Una tasa que se oiga: 6 filas
+por segundo (entre 2 y 10).
+
+19
+00:02:38.061 --> 00:02:45.613
+Por qué importa: A más de 10 filas/s con
+pocas filas, el audio queda demasiado
+
+20
+00:02:45.663 --> 00:02:50.049
+corto.
+
+21
+00:02:50.099 --> 00:02:58.120
+Tu conjunto tiene 300 filas y el audio debe
+durar 90 s. ¿A cuántas filas por segundo
+
+22
+00:02:58.170 --> 00:03:00.882
+lo reproduces?
+
+23
+00:03:00.932 --> 00:03:04.799
+Se calcula y se escribe: 3.333
+
+24
+00:03:04.849 --> 00:03:12.924
+Por qué importa: La duración es parte
+del encargo; la tasa se deduce de ella.
+
+25
+00:03:12.974 --> 00:03:20.912
+scd, dos audios de 60–120 s y el informe
+(máx. 3 páginas). En la plataforma deja el
+
+26
+00:03:20.962 --> 00:03:26.743
+conjunto cargado y reproducido
+(al menos 300 mensajes).
+
+27
+00:03:26.793 --> 00:03:35.446
+Un CSV propio: una fila por
+momento, columnas numéricas.

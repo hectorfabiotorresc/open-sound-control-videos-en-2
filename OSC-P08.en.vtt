@@ -1,0 +1,128 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Halfway there
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P08 · How to hand in the midterm
+
+3
+00:00:18.433 --> 00:00:28.618
+The hand-in: the CSV, the patch or code, the two
+versions and a short video of the chain sounding.
+
+4
+00:00:28.668 --> 00:00:36.219
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:36.269 --> 00:00:45.336
+The rehearsal: a dataset loaded and
+heard before sending it to Pd or SC.
+
+6
+00:00:48.189 --> 00:00:56.133
+Load the dataset you'll use into the
+player: at least 150 rows and 3 numeric
+
+7
+00:00:56.183 --> 00:00:58.502
+columns.
+
+8
+00:00:58.552 --> 00:01:07.225
+“What will be checked”: the
+grading criteria, before you start.
+
+9
+00:01:07.275 --> 00:01:13.135
+Your own CSV: one row per
+moment, numeric columns.
+
+10
+00:01:13.185 --> 00:01:20.731
+Why it matters: With 150 rows at 2–3
+rows/s you have 60 s of material.
+
+11
+00:01:20.781 --> 00:01:28.802
+Save your two midterm versions in the
+designer: distinct configurations that,
+
+12
+00:01:28.852 --> 00:01:34.566
+between them, control
+frequency, cutoff and amplitude.
+
+13
+00:01:34.616 --> 00:01:53.940
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+14
+00:01:53.990 --> 00:02:13.612
+Mapping “bright”: the same
+data, another curve (exp).
+
+15
+00:02:13.662 --> 00:02:21.598
+Why it matters: If both versions only change
+timbre, they don't answer the question
+
+16
+00:02:21.648 --> 00:02:25.654
+in two ways.
+
+17
+00:02:25.704 --> 00:02:31.948
+Play your dataset at a rate
+of 2 to 10 rows per second.
+
+18
+00:02:31.998 --> 00:02:38.011
+A rate you can hear: 6 rows
+per second (between 2 and 10).
+
+19
+00:02:38.061 --> 00:02:45.613
+Why it matters: Above 10 rows/s with few
+
+20
+00:02:45.663 --> 00:02:50.049
+rows, the audio is too short.
+
+21
+00:02:50.099 --> 00:02:58.120
+Your dataset has 300 rows and the audio
+must last 90 s. At how many rows per second
+
+22
+00:02:58.170 --> 00:03:00.882
+do you play it?
+
+23
+00:03:00.932 --> 00:03:04.799
+Work it out and type it: 3.333
+
+24
+00:03:04.849 --> 00:03:12.924
+Why it matters: Duration is part of
+the brief; the rate follows from it.
+
+25
+00:03:12.974 --> 00:03:20.912
+scd, two 60–120 s audio files and the
+report (max. 3 pages). On the platform leave
+
+26
+00:03:20.962 --> 00:03:26.743
+the dataset loaded and played
+(at least 300 messages).
+
+27
+00:03:26.793 --> 00:03:35.446
+Your own CSV: one row per
+moment, numeric columns.

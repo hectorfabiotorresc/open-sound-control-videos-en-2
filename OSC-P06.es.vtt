@@ -1,0 +1,123 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+El mundo en una columna
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P06 · De un CSV a Sonic Pi
+
+3
+00:00:18.421 --> 00:00:27.687
+Sonic Pi recibe en el 4560: live_loop con
+sync "/osc*/tspm/datos/*" toca cada fila.
+
+4
+00:00:27.737 --> 00:00:35.286
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:35.336 --> 00:00:45.375
+Un conjunto del curso, reproducido:
+cada fila sale como mensaje y suena.
+
+6
+00:00:48.226 --> 00:00:56.016
+Carga en el reproductor un conjunto con
+al menos 100 filas y 3 columnas numéricas
+
+7
+00:00:56.066 --> 00:00:59.472
+(del curso o tuyo).
+
+8
+00:00:59.522 --> 00:01:08.180
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+9
+00:01:08.230 --> 00:01:14.095
+Un CSV propio: una fila por
+momento, columnas numéricas.
+
+10
+00:01:14.145 --> 00:01:22.013
+Por qué importa: Con pocas filas no hay
+forma que oír; con pocas columnas no hay
+
+11
+00:01:22.063 --> 00:01:25.220
+relaciones.
+
+12
+00:01:25.270 --> 00:01:31.597
+Ajusta la tasa del reproductor
+entre 4 y 20 filas por segundo.
+
+13
+00:01:31.647 --> 00:01:37.744
+Una tasa que se oiga: 12 filas
+por segundo (entre 4 y 20).
+
+14
+00:01:37.794 --> 00:01:45.739
+Por qué importa: A 60 filas/s los eventos
+se funden y los receptores lentos pierden
+
+15
+00:01:45.789 --> 00:01:50.488
+mensajes.
+
+16
+00:01:50.538 --> 00:01:56.709
+Reproduce el conjunto hasta
+enviar al menos 200 mensajes.
+
+17
+00:01:56.759 --> 00:02:08.636
+Reproducir: cada fila sale como
+/tspm/datos/<fuente>/<canal> y suena.
+
+18
+00:02:08.686 --> 00:02:16.922
+Por qué importa: Oír el conjunto completo
+es la única forma de juzgar el mapeo.
+
+19
+00:02:16.972 --> 00:02:24.756
+Un año de datos diarios (365 filas) se
+reproduce a 10 filas por segundo. ¿Cuántos
+
+20
+00:02:24.806 --> 00:02:27.436
+segundos dura?
+
+21
+00:02:27.486 --> 00:02:31.275
+Se calcula y se escribe: 36.5
+
+22
+00:02:31.325 --> 00:02:38.880
+Por qué importa: La duración decide si
+la sonificación cabe en una pieza, una
+
+23
+00:02:38.930 --> 00:02:43.012
+instalación o un aviso.
+
+24
+00:02:43.062 --> 00:02:51.075
+Elige un conjunto de datos real (abierto,
+citado), reprodúcelo a OSC con Python y
+
+25
+00:02:51.125 --> 00:02:56.146
+escribe una pieza en
+Sonic Pi que lo escuche.
+
+26
+00:02:56.196 --> 00:03:04.929
+Un CSV propio: una fila por
+momento, columnas numéricas.

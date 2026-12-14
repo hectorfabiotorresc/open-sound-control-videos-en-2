@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+To play is to perform
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P15 · Constelación:
+Unity + SuperCollider
+
+3
+00:00:18.429 --> 00:00:27.614
+In Unity, the course project sends
+/tspm/juego/evento to SuperCollider on 57120.
+
+4
+00:00:27.664 --> 00:00:35.208
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:38.060 --> 00:00:45.925
+Play until you emit at least one jump
+and one star, and move at least one state
+
+6
+00:00:45.975 --> 00:00:48.302
+variable.
+
+7
+00:00:48.352 --> 00:00:57.012
+“What will be checked”: the
+grading criteria, before you start.
+
+8
+00:00:57.062 --> 00:01:17.207
+Play: arrows to move and space to
+jump; each event goes out over OSC.
+
+9
+00:01:17.257 --> 00:01:24.813
+The game listens too: external state
+as if it came from SC or a sensor.
+
+10
+00:01:24.863 --> 00:01:32.801
+Why it matters: Checking each event goes
+out is the first step before designing its
+
+11
+00:01:32.851 --> 00:01:35.775
+sound.
+
+12
+00:01:35.825 --> 00:01:43.845
+Build a star event in the message lab:
+/tspm/juego/evento with the type (text) and
+
+13
+00:01:43.895 --> 00:01:48.451
+the height (float).
+
+14
+00:01:48.501 --> 00:01:55.132
+Address /tspm/juego/evento and
+arguments that give the tag ,sf.
+
+15
+00:01:55.182 --> 00:02:01.816
+The point decides the type: 440.0
+is a float (f), 7 is an int (i).
+
+16
+00:02:01.866 --> 00:02:09.805
+Why it matters: A single /evento with the
+type as text avoids one address per event
+
+17
+00:02:09.855 --> 00:02:14.470
+and simplifies the receiver.
+
+18
+00:02:14.520 --> 00:02:22.459
+At 60 frames per second, how many milliseconds
+does each frame have? (two decimals)
+
+19
+00:02:22.509 --> 00:02:26.371
+Work it out and type it: 16.67
+
+20
+00:02:26.421 --> 00:02:34.360
+Why it matters: An OSC event applied in
+Update can be up to one frame late: 17 ms,
+
+21
+00:02:34.410 --> 00:02:39.949
+noticeable in fast rhythms.
+
+22
+00:02:39.999 --> 00:02:44.552
+Mark the adaptive audio techniques.
+
+23
+00:02:44.602 --> 00:02:49.617
+Tick every correct
+answer, and nothing else.
+
+24
+00:02:49.667 --> 00:02:57.744
+Why it matters: A fixed loop is linear
+audio: it doesn't respond to the game.
+
+25
+00:02:57.794 --> 00:03:06.270
+Make a playable prototype in Unity (it can
+start from “Constellation”) whose events…
+
+26
+00:03:06.320 --> 00:03:14.489
+SC, Pd or Sonic Pi and whose state changes
+with external OSC (sensor, EEG or surface).
+
+27
+00:03:14.539 --> 00:03:34.595
+Play: arrows to move and space to
+jump; each event goes out over OSC.
+
+28
+00:03:34.645 --> 00:03:42.500
+The game listens too: external state
+as if it came from SC or a sensor.
+
+29
+00:03:42.550 --> 00:03:50.714
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

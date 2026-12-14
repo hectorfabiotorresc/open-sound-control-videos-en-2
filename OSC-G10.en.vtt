@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+IanniX
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G10 · Guide · IanniX
+
+3
+00:00:27.400 --> 00:00:30.750
+1 · Cursors, curves
+and triggers in a score
+
+4
+00:00:30.800 --> 00:00:34.150
+2 · Each cursor sends
+/tspm/iannix/cursor with its position
+
+5
+00:00:34.200 --> 00:00:39.042
+3 · /iannix/play and /iannix/goto
+drive the transport from outside
+
+6
+00:00:42.792 --> 00:00:55.992
+Three cursors: SuperCollider turns
+each position into pitch and timbre
+
+7
+00:00:59.792 --> 00:01:12.992
+Data score: the curves are series
+from a file, they sound as voices
+
+8
+00:01:13.792 --> 00:01:19.566
+Python drives the transport over OSC:
+
+9
+00:01:19.606 --> 00:01:26.992
+the score is one more
+instrument on the network
+
+10
+00:01:31.592 --> 00:01:34.842
+✓ IanniX port 1234;
+output to SuperCollider
+
+11
+00:01:34.892 --> 00:01:37.442
+✓ Scores in
+Material_cine/iannix/partituras
+
+12
+00:01:37.492 --> 00:01:41.333
+✓ Sound: sonido_iannix.scd
+
+13
+00:01:42.483 --> 00:01:52.883
+Use it in week 13 · From
+UPIC to IanniX: drawn time

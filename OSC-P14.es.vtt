@@ -1,0 +1,149 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+La escena escucha
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P14 · Animación por
+OSC y choques que suenan
+
+3
+00:00:18.427 --> 00:00:28.010
+En Blender, el complemento del curso recibe
+en el 9100 y mueve objetos con bpy.app.timers.
+
+4
+00:00:28.060 --> 00:00:35.610
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:35.660 --> 00:00:41.528
+Objetos que caen: cada rebote
+es un mensaje y un sonido.
+
+6
+00:00:41.578 --> 00:00:52.474
+Objetos que caen y rebotan; cada choque
+envía /tspm/escena/choque y suena.
+
+7
+00:00:55.325 --> 00:01:03.272
+Pon en marcha una escena con al menos 3
+objetos y deja que se produzcan al menos 10
+
+8
+00:01:03.322 --> 00:01:07.644
+choques sonificados.
+
+9
+00:01:07.694 --> 00:01:16.354
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+10
+00:01:16.404 --> 00:01:31.171
+Objetos que caen y rebotan; cada choque
+envía /tspm/escena/choque y suena.
+
+11
+00:01:31.221 --> 00:01:39.244
+Por qué importa: Con tres objetos a velocidades
+distintas aparece un ritmo propio de
+
+12
+00:01:39.294 --> 00:01:42.219
+la escena.
+
+13
+00:01:42.269 --> 00:01:50.214
+Arma en el laboratorio de mensajes un
+choque: /tspm/escena/choque con el nombre del
+
+14
+00:01:50.264 --> 00:01:54.361
+objeto, la velocidad y la altura.
+
+15
+00:01:54.411 --> 00:02:01.205
+Dirección /tspm/escena/choque y
+argumentos que den la etiqueta ,sff.
+
+16
+00:02:01.255 --> 00:02:07.883
+El punto decide el tipo: 440.0
+es float (f), 7 es int (i).
+
+17
+00:02:07.933 --> 00:02:15.416
+Por qué importa: Si Blender, Unity y la
+web envían el mismo mensaje, el mismo
+
+18
+00:02:15.466 --> 00:02:19.622
+receptor sirve para todos.
+
+19
+00:02:19.672 --> 00:02:27.608
+Una animación de 30 s a 24 cuadros por
+segundo envía la posición en cada cuadro.
+
+20
+00:02:27.658 --> 00:02:32.833
+¿Cuántos mensajes de
+posición envía por objeto?
+
+21
+00:02:32.883 --> 00:02:36.598
+Se calcula y se escribe: 720
+
+22
+00:02:36.648 --> 00:02:44.123
+Por qué importa: Con 10 objetos son 7200
+mensajes: suficiente para saturar un
+
+23
+00:02:44.173 --> 00:02:50.173
+receptor lento; envía solo
+lo que vas a sonificar.
+
+24
+00:02:50.223 --> 00:02:58.089
+Ordena los pasos para obtener el video
+final con los choques sonando en sincronía.
+
+25
+00:02:58.139 --> 00:03:03.693
+Se ordenan los pasos con
+las flechas ↑ de cada fila.
+
+26
+00:03:03.743 --> 00:03:11.764
+Por qué importa: El render no es tiempo
+real: enviar OSC durante el render
+
+27
+00:03:11.814 --> 00:03:15.739
+desincroniza el sonido.
+
+28
+00:03:15.789 --> 00:03:23.801
+Haz una animación de 20–40 s dirigida por
+OSC (datos, sensor o EEG) y una escena que
+
+29
+00:03:23.851 --> 00:03:29.255
+envíe posiciones y choques
+sonificados en SC o Pd.
+
+30
+00:03:29.305 --> 00:03:48.959
+Objetos que caen y rebotan; cada choque
+envía /tspm/escena/choque y suena.
+
+31
+00:03:49.009 --> 00:03:57.171
+✔ Lo medible lo revisa la plataforma;
+la defensa y la calidad, tu docente.

@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Sonic Pi
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G04 · Guide · Sonic Pi
+
+3
+00:00:27.400 --> 00:00:31.150
+1 · Preferences > I/O: allow
+incoming OSC messages (4560)
+
+4
+00:00:31.200 --> 00:00:34.150
+2 · sync "/osc*/tspm/…" inside a live_loop
+
+5
+00:00:34.200 --> 00:00:38.250
+3 · Log and scope show every note
+
+6
+00:00:42.000 --> 00:00:47.700
+Run: both live_loops wait with sync
+
+7
+00:00:48.500 --> 00:01:02.700
+Every /tspm/synth/a/nota is a
+:prophet note: scope and log
+
+8
+00:01:06.500 --> 00:01:15.700
+Weather data at 5 Hz: temperature → pitch,
+humidity → brightness, wind → volume
+
+9
+00:01:16.500 --> 00:01:34.700
+The :dsaw log rises with the
+data: the CSV becomes audible
+
+10
+00:01:39.300 --> 00:01:42.550
+✓ Sonic Pi listens for OSC on 4560
+
+11
+00:01:42.600 --> 00:01:45.150
+✓ sync "/osc*/…" + use_real_time
+
+12
+00:01:45.200 --> 00:01:49.042
+✓ Examples: 08_Ejemplos_OSC/04_SonicPi
+
+13
+00:01:50.192 --> 00:02:00.592
+Use it in week 6 · Open data,
+normalization and time

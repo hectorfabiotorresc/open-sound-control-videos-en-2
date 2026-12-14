@@ -1,0 +1,76 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.600
+OSC-INS2 · Unidad 2 ·
+Entornos de síntesis y código
+
+2
+00:00:07.500 --> 00:00:11.500
+La Unidad 2 trae el sonido.
+
+3
+00:00:12.500 --> 00:00:16.587
+Van a recibir OSC en Pure Data y
+SuperCollider y a enviarlo desde Python.
+
+4
+00:00:16.627 --> 00:00:19.131
+Y presentaremos la teoría
+de la sonificación:
+
+5
+00:00:19.171 --> 00:00:21.053
+audificación, mapeo de parámetros,
+
+6
+00:00:21.093 --> 00:00:24.542
+sonificación basada en modelos,
+iconos auditivos y *earcons*.
+
+7
+00:00:25.542 --> 00:00:28.798
+La idea clave de esta unidad es el mapeo.
+
+8
+00:00:28.838 --> 00:00:30.567
+¿Lineal o exponencial?
+
+9
+00:00:30.607 --> 00:00:33.461
+¿Cuantizado a una escala o continuo?
+
+10
+00:00:33.501 --> 00:00:35.953
+Dato que sube, altura que sube…
+
+11
+00:00:35.993 --> 00:00:38.446
+¿o al revés? ¿Suave o granular?
+
+12
+00:00:38.486 --> 00:00:42.787
+Cada decisión revela algo
+del dato y oculta otra cosa.
+
+13
+00:00:42.827 --> 00:00:48.575
+Desde ahora, cada producto les pide
+al menos dos mapeos del mismo flujo,
+
+14
+00:00:48.615 --> 00:00:50.625
+y el juicio de sus oídos.
+
+15
+00:00:51.625 --> 00:00:55.330
+En la semana 6 trabajarán con
+un conjunto de datos real.
+
+16
+00:00:55.370 --> 00:00:57.336
+Revisen su licencia y cítenlo.
+
+17
+00:00:57.376 --> 00:00:59.583
+Los datos también tienen autores.

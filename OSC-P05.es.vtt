@@ -1,0 +1,131 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Un servidor que canta
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P05 · Una sonificación suave
+y una granular del mismo flujo
+
+3
+00:00:18.393 --> 00:00:28.727
+En SC: SynthDef, luego OSCdef en /tspm/synth/a/freq;
+el post muestra cada mensaje que llega.
+
+4
+00:00:28.777 --> 00:00:36.329
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:36.379 --> 00:00:48.045
+La misma serie de datos que en la
+semana 4, ahora para SuperCollider.
+
+6
+00:00:50.896 --> 00:00:58.909
+Guarda configuraciones que usen, entre
+todas, el mapeo exponencial y el granular.
+
+7
+00:00:58.959 --> 00:01:07.609
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+8
+00:01:07.659 --> 00:01:25.232
+Mapeo «smooth»: cada regla lleva un
+canal a un parámetro con una curva.
+
+9
+00:01:25.282 --> 00:01:42.508
+Mapeo «bright»: el mismo
+dato, otra curva (granular).
+
+10
+00:01:42.558 --> 00:01:51.027
+Por qué importa: Es la base del producto:
+el mismo flujo, dos resultados sonoros.
+
+11
+00:01:51.077 --> 00:01:58.791
+Con el suavizado del curso, fc = 5 Hz y
+100 actualizaciones por segundo, ¿cuánto
+
+12
+00:01:58.841 --> 00:02:03.930
+vale k = 1 − e^(−2π·fc/tasa)?
+(tres decimales)
+
+13
+00:02:03.980 --> 00:02:07.923
+Se calcula y se escribe: 0.2696
+
+14
+00:02:07.973 --> 00:02:15.993
+Por qué importa: k depende de la tasa:
+si duplicas la tasa sin recalcular k, el
+
+15
+00:02:16.043 --> 00:02:20.578
+suavizado se vuelve más rápido.
+
+16
+00:02:20.628 --> 00:02:25.187
+latency y los bundles en SuperCollider.
+
+17
+00:02:25.237 --> 00:02:30.254
+Se marcan todas las
+correctas, y ninguna más.
+
+18
+00:02:30.304 --> 00:02:38.245
+Por qué importa: scsynth ejecuta en el
+acto un bundle tardío y avisa «late»: no lo
+
+19
+00:02:38.295 --> 00:02:41.146
+descarta.
+
+20
+00:02:41.196 --> 00:02:47.825
+Ordena los pasos para que un flujo
+externo suene en SuperCollider.
+
+21
+00:02:47.875 --> 00:02:53.431
+Se ordenan los pasos con
+las flechas ↑ de cada fila.
+
+22
+00:02:53.481 --> 00:03:01.565
+Por qué importa: set antes de que exista
+~voz, cada mensaje produce un error.
+
+23
+00:03:01.615 --> 00:03:09.708
+Escribe un SynthDef y los OSCdef que
+sonifiquen un flujo de datos, en dos versiones:
+
+24
+00:03:09.758 --> 00:03:17.780
+«suave» (voz continua con Lag) y «granular»
+(nube cuya densidad sigue al dato).
+
+25
+00:03:17.830 --> 00:03:33.308
+Mapeo «smooth»: cada regla lleva un
+canal a un parámetro con una curva.
+
+26
+00:03:33.358 --> 00:03:50.336
+Mapeo «bright»: el mismo
+dato, otra curva (granular).
+
+27
+00:03:50.386 --> 00:03:58.549
+✔ Lo medible lo revisa la plataforma;
+la defensa y la calidad, tu docente.

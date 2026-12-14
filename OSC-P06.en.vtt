@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+The world in a column
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P06 · From a CSV to Sonic Pi
+
+3
+00:00:18.421 --> 00:00:27.687
+Sonic Pi receives on 4560: a live_loop with
+sync "/osc*/tspm/datos/*" plays every row.
+
+4
+00:00:27.737 --> 00:00:35.286
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:35.336 --> 00:00:45.375
+A course dataset, played back: every
+row goes out as a message and sounds.
+
+6
+00:00:48.226 --> 00:00:56.016
+Load into the player a dataset with at
+least 100 rows and 3 numeric columns (from
+
+7
+00:00:56.066 --> 00:00:59.472
+the course or your own).
+
+8
+00:00:59.522 --> 00:01:08.180
+“What will be checked”: the
+grading criteria, before you start.
+
+9
+00:01:08.230 --> 00:01:14.095
+Your own CSV: one row per
+moment, numeric columns.
+
+10
+00:01:14.145 --> 00:01:22.013
+Why it matters: With few rows there's no
+shape to hear; with few columns there are
+
+11
+00:01:22.063 --> 00:01:25.220
+no relations.
+
+12
+00:01:25.270 --> 00:01:31.597
+Set the player's rate between
+4 and 20 rows per second.
+
+13
+00:01:31.647 --> 00:01:37.744
+A rate you can hear: 12 rows
+per second (between 4 and 20).
+
+14
+00:01:37.794 --> 00:01:45.739
+Why it matters: At 60 rows/s events blur
+
+15
+00:01:45.789 --> 00:01:50.488
+and slow receivers lose messages.
+
+16
+00:01:50.538 --> 00:01:56.709
+Play the dataset until at least
+200 messages have been sent.
+
+17
+00:01:56.759 --> 00:02:08.636
+Play: each row goes out as
+/tspm/datos/<source>/<channel> and sounds.
+
+18
+00:02:08.686 --> 00:02:16.922
+Why it matters: Hearing the whole set
+is the only way to judge the mapping.
+
+19
+00:02:16.972 --> 00:02:24.756
+A year of daily data (365 rows) is played
+at 10 rows per second. How many seconds
+
+20
+00:02:24.806 --> 00:02:27.436
+does it last?
+
+21
+00:02:27.486 --> 00:02:31.275
+Work it out and type it: 36.5
+
+22
+00:02:31.325 --> 00:02:38.880
+Why it matters: The duration decides
+whether the sonification fits a piece, an
+
+23
+00:02:38.930 --> 00:02:43.012
+installation or an alert.
+
+24
+00:02:43.062 --> 00:02:51.075
+Choose a real dataset (open, cited), play
+it to OSC with Python and write a Sonic Pi
+
+25
+00:02:51.125 --> 00:02:56.146
+piece that listens to it.
+
+26
+00:02:56.196 --> 00:03:04.929
+Your own CSV: one row per
+moment, numeric columns.

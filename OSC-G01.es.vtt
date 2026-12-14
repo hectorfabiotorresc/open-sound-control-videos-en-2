@@ -1,0 +1,66 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Protokol
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G01 · Guía · Protokol
+
+3
+00:00:27.400 --> 00:00:30.750
+1 · Pestaña OSC, puerto y casilla Enabled
+
+4
+00:00:30.800 --> 00:00:34.950
+2 · Cada línea: origen, dirección,
+etiquetas de tipo y valores
+
+5
+00:00:35.000 --> 00:00:39.458
+3 · Marker y Clear para
+documentar una prueba
+
+6
+00:00:43.208 --> 00:00:49.908
+Enabled: Protokol escucha en el
+puerto que elijas (aquí el 8000)
+
+7
+00:00:50.708 --> 00:00:54.545
+Un mensaje con cada etiqueta
+de tipo y un bundle:
+
+8
+00:00:54.585 --> 00:00:57.908
+Protokol muestra el tipo de cada argumento
+
+9
+00:01:01.708 --> 00:01:11.908
+Un dato senoidal: cada línea es un
+mensaje UDP con dirección, tipo y valor
+
+10
+00:01:12.708 --> 00:01:24.408
+Marker deja una marca en el registro:
+así se separan las pruebas
+
+11
+00:01:29.008 --> 00:01:33.458
+✓ Protokol: el primer lugar
+donde mirar si algo no suena
+
+12
+00:01:33.508 --> 00:01:36.358
+✓ Puerto del curso para monitorear: 9002
+
+13
+00:01:36.408 --> 00:01:40.958
+✓ Dirección + etiqueta
+de tipos + argumentos
+
+14
+00:01:42.108 --> 00:01:52.508
+Úsala en la semana 1 · De
+MIDI a la red: nace OSC

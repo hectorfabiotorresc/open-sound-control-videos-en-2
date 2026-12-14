@@ -1,0 +1,169 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+El tiempo también viaja
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P03 · Un bundle que suena a
+tiempo y un espacio de nombres
+
+3
+00:00:18.418 --> 00:00:27.536
+En SuperCollider, un bundle con s.sendBundle(0.2,
+…) suena 200 ms después, a tiempo.
+
+4
+00:00:27.586 --> 00:00:35.137
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:35.187 --> 00:00:42.361
+Primero el espacio de nombres de un
+proyecto, y un patrón que lo recorre.
+
+6
+00:00:42.411 --> 00:00:48.550
+Un espacio de nombres propio:
+12 direcciones bajo /tspm/.
+
+7
+00:00:51.402 --> 00:00:59.038
+Escribe un patrón que llegue a la
+frecuencia de las voces a y b, y a nada más.
+
+8
+00:00:59.088 --> 00:01:07.739
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+9
+00:01:07.789 --> 00:01:15.349
+El patrón /tspm/synth/[ab]/freq: debe
+encender 2 direcciones y ninguna otra.
+
+10
+00:01:15.399 --> 00:01:23.266
+Por qué importa: Un patrón demasiado amplio
+cambia parámetros que no querías tocar
+
+11
+00:01:23.316 --> 00:01:27.402
+en el concierto.
+
+12
+00:01:27.452 --> 00:01:35.313
+1, escribe un patrón que llegue a cualquier
+dirección que termine en alpha, esté a
+
+13
+00:01:35.363 --> 00:01:39.842
+la profundidad que esté.
+
+14
+00:01:39.892 --> 00:01:46.983
+El patrón /tspm/*/*/alpha: debe
+encender 2 direcciones y ninguna otra.
+
+15
+00:01:47.033 --> 00:01:55.035
+Por qué importa: Sirve para escuchar
+una banda del EEG venga de donde venga.
+
+16
+00:01:55.085 --> 00:02:02.569
+En el laboratorio de mensajes, cambia
+a modo bundle y arma uno con al menos 3
+
+17
+00:02:02.619 --> 00:02:07.333
+mensajes válidos y un timetag adelantado.
+
+18
+00:02:07.383 --> 00:02:13.248
+Modo bundle: varios mensajes
+que se ejecutan a la vez.
+
+19
+00:02:13.298 --> 00:02:20.315
+El timetag adelantado 500 ms: el
+receptor lo guarda y lo toca a tiempo.
+
+20
+00:02:20.365 --> 00:02:28.381
+Por qué importa: Un acorde (tres notas) o
+un cambio de escena debe llegar entero y a
+
+21
+00:02:28.431 --> 00:02:31.128
+la vez.
+
+22
+00:02:31.178 --> 00:02:39.123
+La red tiene 8 ms de retardo y jitter de
+6 ms. Configura el laboratorio de red para
+
+23
+00:02:39.173 --> 00:02:43.032
+que ningún evento suene tarde.
+
+24
+00:02:43.082 --> 00:02:48.796
+Sin bundles el pulso tiembla
+con el jitter de la red.
+
+25
+00:02:48.846 --> 00:02:57.811
+Bundles con timetag y un adelanto
+mayor que el retardo más el jitter.
+
+26
+00:02:57.861 --> 00:03:05.651
+Por qué importa: Elegir la latencia de
+planificación es un compromiso: muy poca
+
+27
+00:03:05.701 --> 00:03:11.253
+suena tarde, mucha se
+siente lenta al tocar.
+
+28
+00:03:11.303 --> 00:03:18.859
+Una página web debe enviar OSC a
+SuperCollider. Elige en el laboratorio el
+
+29
+00:03:18.909 --> 00:03:23.468
+transporte que puede usar el navegador.
+
+30
+00:03:23.518 --> 00:03:30.305
+Un navegador no abre sockets UDP:
+habla WebSocket con el puente.
+
+31
+00:03:30.355 --> 00:03:36.510
+Por qué importa: mjs, que
+reenvía WebSocket ↔ UDP.
+
+32
+00:03:36.560 --> 00:03:44.888
+Diseña el espacio de nombres de un proyecto
+(al menos 12 direcciones /tspm/… con tipos y
+
+33
+00:03:44.938 --> 00:03:53.345
+rangos documentados) y deja escrito en el
+laboratorio de direcciones el espacio completo.
+
+34
+00:03:53.395 --> 00:04:00.279
+Un espacio de nombres propio:
+12 direcciones bajo /tspm/.
+
+35
+00:04:00.329 --> 00:04:08.490
+✔ Lo medible lo revisa la plataforma;
+la defensa y la calidad, tu docente.

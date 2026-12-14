@@ -1,0 +1,88 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.600
+OSC-INS1 · Unidad 1 · El protocolo
+
+2
+00:00:07.500 --> 00:00:12.208
+La Unidad 1 trata del protocolo
+mismo, hasta los bytes.
+
+3
+00:00:13.208 --> 00:00:14.465
+¿Por qué bytes?
+
+4
+00:00:14.505 --> 00:00:19.769
+Porque cuando algo no funciona —y en
+los sistemas en red siempre hay algo que
+
+5
+00:00:19.809 --> 00:00:24.660
+al principio no funciona— hay que
+ver qué viaja de verdad por el cable.
+
+6
+00:00:24.700 --> 00:00:29.757
+Van a construir mensajes a mano,
+en hexadecimal, y a leerlos en Wireshark.
+
+7
+00:00:29.797 --> 00:00:35.337
+Descubrirán por qué toda cadena termina
+en ceros, por qué los números viajan «con
+
+8
+00:00:35.377 --> 00:00:40.750
+el extremo grande primero» y por qué la
+etiqueta de tipo empieza con una coma.
+
+9
+00:00:41.750 --> 00:00:44.424
+En la semana 3 agregamos
+tiempo y estructura.
+
+10
+00:00:44.464 --> 00:00:49.009
+Un *bundle* puede llevar una marca de
+tiempo que dice «toca esto exactamente
+
+11
+00:00:49.049 --> 00:00:52.266
+en ese momento»: así le
+ganamos al *jitter* de la red.
+
+12
+00:00:52.306 --> 00:00:56.790
+Los patrones de dirección permiten que
+un mensaje llegue a muchos destinos.
+
+13
+00:00:56.830 --> 00:01:00.952
+Y van a diseñar su primer espacio
+de nombres: el contrato que permite
+
+14
+00:01:00.992 --> 00:01:04.792
+que distintos programas,
+y distintas personas, trabajen juntos.
+
+15
+00:01:05.792 --> 00:01:08.638
+En la sesión en vivo de la semana 3,
+
+16
+00:01:08.678 --> 00:01:13.128
+todos enviarán mensajes a mi
+computador al mismo tiempo.
+
+17
+00:01:13.168 --> 00:01:17.778
+Va a sonar caótico. Después
+lo arreglaremos con *bundles*.
+
+18
+00:01:17.818 --> 00:01:22.709
+Traigan sus preguntas, y su
+equipo con el puente funcionando.

@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Never block the audio
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P09 · The plugin in
+Logic Pro with three presets
+
+3
+00:00:18.489 --> 00:00:29.606
+The plugin built as an AU loads in Logic Pro (validated
+with auval); each preset is saved with the project.
+
+4
+00:00:29.656 --> 00:00:37.209
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:37.259 --> 00:00:45.762
+The starting point for the
+presets: the mapping you hear now.
+
+6
+00:00:48.615 --> 00:00:56.251
+Save three distinct mapping configurations
+that control, among them, frequency,
+
+7
+00:00:56.301 --> 00:01:00.087
+cutoff and amplitude.
+
+8
+00:01:00.137 --> 00:01:08.803
+“What will be checked”: the
+grading criteria, before you start.
+
+9
+00:01:08.853 --> 00:01:28.102
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+10
+00:01:28.152 --> 00:01:45.209
+Mapping “bright”: the same
+data, another curve (exp).
+
+11
+00:01:45.259 --> 00:02:05.023
+Mapping “granular”: the same
+data, another curve (lineal).
+
+12
+00:02:05.073 --> 00:02:12.782
+Why it matters: Designing presets before
+coding avoids recompiling for every
+
+13
+00:02:12.832 --> 00:02:16.142
+listening test.
+
+14
+00:02:16.192 --> 00:02:23.750
+Make your configurations use, among
+them, the scale and the inverted mapping.
+
+15
+00:02:23.800 --> 00:02:39.326
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+16
+00:02:39.376 --> 00:02:56.354
+Mapping “bright”: the same
+data, another curve (invertido).
+
+17
+00:02:56.404 --> 00:03:03.811
+Why it matters: Scale
+gives melody; inverted
+
+18
+00:03:03.861 --> 00:03:08.941
+fixes polarities: two different tools.
+
+19
+00:03:08.991 --> 00:03:16.849
+A SmoothedValue with a 50 ms ramp at 48
+kHz: in how many samples does it reach the
+
+20
+00:03:16.899 --> 00:03:21.382
+target?
+
+21
+00:03:21.432 --> 00:03:25.223
+Work it out and type it: 2400
+
+22
+00:03:25.273 --> 00:03:33.216
+Why it matters: If the sample rate
+changes, reset() must be recomputed in
+
+23
+00:03:33.266 --> 00:03:36.498
+prepareToPlay.
+
+24
+00:03:36.548 --> 00:03:42.722
+Order the steps to get the
+plugin working in the DAW.
+
+25
+00:03:42.772 --> 00:03:48.325
+The steps are put in order
+with each row's ↑ arrows.
+
+26
+00:03:48.375 --> 00:03:56.312
+Why it matters: If you send data before
+loading the plugin, nobody listens on the
+
+27
+00:03:56.362 --> 00:03:59.980
+port and it's lost.
+
+28
+00:04:00.030 --> 00:04:08.046
+Build the plugin (VST3, AU or Standalone)
+with your own three presets and test it in
+
+29
+00:04:08.096 --> 00:04:12.800
+Logic Pro (or in Ardour) with real data.
+
+30
+00:04:12.850 --> 00:04:32.587
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+31
+00:04:32.637 --> 00:04:51.110
+Mapping “bright”: the same
+data, another curve (exp).
+
+32
+00:04:51.160 --> 00:05:11.573
+Mapping “granular”: the same
+data, another curve (lineal).
+
+33
+00:05:11.623 --> 00:05:19.789
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+IanniX
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G10 · Guía · IanniX
+
+3
+00:00:27.400 --> 00:00:30.750
+1 · Cursores, curvas y
+disparadores de una partitura
+
+4
+00:00:30.800 --> 00:00:34.150
+2 · Cada cursor envía
+/tspm/iannix/cursor con su posición
+
+5
+00:00:34.200 --> 00:00:39.042
+3 · /iannix/play y /iannix/goto
+controlan el transporte desde fuera
+
+6
+00:00:42.792 --> 00:00:55.992
+Tres cursores: SuperCollider convierte
+cada posición en altura y timbre
+
+7
+00:00:59.792 --> 00:01:12.992
+Partitura de datos: las curvas son
+series de un archivo, suenan como voces
+
+8
+00:01:13.792 --> 00:01:26.992
+El transporte lo mueve Python por OSC:
+la partitura es otro instrumento de la red
+
+9
+00:01:31.592 --> 00:01:34.842
+✓ Puerto de IanniX 1234;
+salida hacia SuperCollider
+
+10
+00:01:34.892 --> 00:01:37.442
+✓ Partituras en
+Material_cine/iannix/partituras
+
+11
+00:01:37.492 --> 00:01:41.333
+✓ Sonido: sonido_iannix.scd
+
+12
+00:01:42.483 --> 00:01:52.883
+Úsala en la semana 13 · Del
+UPIC a IanniX: tiempo dibujado

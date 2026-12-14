@@ -1,0 +1,52 @@
+WEBVTT
+
+1
+00:00:10.100 --> 00:00:15.800
+Blender
+
+2
+00:00:17.100 --> 00:00:25.600
+OSC-G11 · Guía · Blender y bpy
+
+3
+00:00:27.400 --> 00:00:31.150
+1 · Un socket UDP no bloqueante
+leído con bpy.app.timers
+
+4
+00:00:31.200 --> 00:00:34.150
+2 · /tspm/escena/obj/<nombre>/pos
+mueve objetos
+
+5
+00:00:34.200 --> 00:00:39.458
+3 · Los datos cambian escala
+y emisión de los materiales
+
+6
+00:00:43.208 --> 00:00:52.408
+recibir_osc.py corre dentro de Blender:
+la interfaz nunca se congela
+
+7
+00:00:56.208 --> 00:01:06.408
+Python envía posición, temperatura y
+relajación: la escena responde en vivo
+
+8
+00:01:11.008 --> 00:01:13.558
+✓ Nunca hilos con bpy: temporizadores
+
+9
+00:01:13.608 --> 00:01:16.458
+✓ Las direcciones
+/tspm/escena/* del temario
+
+10
+00:01:16.508 --> 00:01:20.375
+✓ Ejemplos: 08_Ejemplos_OSC/07_Blender
+
+11
+00:01:21.525 --> 00:01:31.925
+Úsala en la semana 14 ·
+Blender escucha y Blender suena

@@ -1,0 +1,88 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.600
+OSC-INS1 · Unit 1 · The protocol
+
+2
+00:00:07.500 --> 00:00:12.208
+Unit 1 is about the protocol
+itself, down to the bytes.
+
+3
+00:00:13.208 --> 00:00:18.647
+Why bytes? Because when something
+doesn't work — and in networked systems,
+
+4
+00:00:18.687 --> 00:00:21.460
+something always doesn't work at first
+
+5
+00:00:21.500 --> 00:00:25.606
+— you need to see what is
+really travelling on the wire.
+
+6
+00:00:25.646 --> 00:00:31.233
+You will build messages by hand, in
+hexadecimal, and read them in Wireshark.
+
+7
+00:00:31.273 --> 00:00:35.009
+You will discover why every
+string ends with zeros,
+
+8
+00:00:35.049 --> 00:00:40.750
+why numbers travel "big end first",
+and why the type tag starts with a comma.
+
+9
+00:00:41.750 --> 00:00:44.270
+In week 3 we add time and structure.
+
+10
+00:00:44.310 --> 00:00:49.604
+A bundle can carry a time tag that says
+"play this exactly at that moment",
+
+11
+00:00:49.644 --> 00:00:52.164
+which is how we beat network jitter.
+
+12
+00:00:52.204 --> 00:00:56.218
+Address patterns let one
+message reach many destinations.
+
+13
+00:00:56.258 --> 00:01:02.191
+And you will design your first namespace:
+the contract that lets different programs,
+
+14
+00:01:02.231 --> 00:01:04.792
+and different people, work together.
+
+15
+00:01:05.792 --> 00:01:08.192
+In our live session of week 3,
+
+16
+00:01:08.232 --> 00:01:13.234
+all of you will send messages
+to my computer at the same time.
+
+17
+00:01:13.274 --> 00:01:15.024
+It will sound chaotic.
+
+18
+00:01:15.064 --> 00:01:17.545
+Then we'll fix it with bundles.
+
+19
+00:01:17.585 --> 00:01:22.709
+Bring your questions — and your
+laptop with the bridge running.

@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Del byte al objeto
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P07 · Compilar y probar la app JUCE
+
+3
+00:00:18.432 --> 00:00:26.999
+CMake compila la app; oscx escuchar 9001
+muestra la respuesta que manda JUCE.
+
+4
+00:00:27.049 --> 00:00:34.602
+El código de partida está en 08_Ejemplos_OSC
+del curso, listo para copiar.
+
+5
+00:00:34.652 --> 00:00:42.049
+Los mensajes que debe entender la app,
+armados aquí para comparar sus bytes.
+
+6
+00:00:42.099 --> 00:00:48.427
+Dirección /tspm/juce/freq y
+argumentos que den la etiqueta ,f.
+
+7
+00:00:48.477 --> 00:00:55.307
+El punto decide el tipo: 440.0
+es float (f), 7 es int (i).
+
+8
+00:00:58.159 --> 00:01:05.641
+Arma el mensaje con que tu aplicación
+responde a un ping (el mismo entero que
+
+9
+00:01:05.691 --> 00:01:10.097
+llegó).
+
+10
+00:01:10.147 --> 00:01:18.823
+«Lo que se va a revisar»: los criterios
+de la corrección, antes de empezar.
+
+11
+00:01:18.873 --> 00:01:24.818
+Dirección /tspm/pong y argumentos
+que den la etiqueta ,i.
+
+12
+00:01:24.868 --> 00:01:31.497
+El punto decide el tipo: 440.0
+es float (f), 7 es int (i).
+
+13
+00:01:31.547 --> 00:01:39.101
+Por qué importa: Si
+respondes con un float, el
+
+14
+00:01:39.151 --> 00:01:44.157
+medidor no reconoce su propio número.
+
+15
+00:01:44.207 --> 00:01:50.145
+Escribe a mano los bytes de
+/tspm/ping con el entero 7.
+
+16
+00:01:50.195 --> 00:01:56.292
+Primero el mensaje /tspm/ping
+7: sus bytes aparecen debajo.
+
+17
+00:01:56.342 --> 00:02:03.575
+Ahora a mano: cada bloque son
+4 bytes; el relleno son ceros.
+
+18
+00:02:03.625 --> 00:02:11.253
+Por qué importa: Es lo que verás en el
+
+19
+00:02:11.303 --> 00:02:16.154
+depurador cuando el ping no vuelva.
+
+20
+00:02:16.204 --> 00:02:24.072
+Quieres actualizar una etiqueta de la
+interfaz con cada mensaje. ¿Qué oyente usas?
+
+21
+00:02:24.122 --> 00:02:30.982
+La respuesta:
+OSCReceiver::Listener<OSCReceiver::MessageLoopCallback>
+
+22
+00:02:31.032 --> 00:02:38.666
+Por qué importa: Tocar la interfaz desde
+otro hilo produce fallos intermitentes
+
+23
+00:02:38.716 --> 00:02:42.643
+difíciles de encontrar.
+
+24
+00:02:42.693 --> 00:02:48.866
+Ordena los pasos para enviar
+un mensaje con juce::OSCSender.
+
+25
+00:02:48.916 --> 00:02:54.475
+Se ordenan los pasos con
+las flechas ↑ de cada fila.
+
+26
+00:02:54.525 --> 00:03:02.316
+Por qué importa: connect solo prepara el
+socket UDP: se hace una vez, no antes de
+
+27
+00:03:02.366 --> 00:03:05.365
+cada envío.
+
+28
+00:03:05.415 --> 00:03:13.743
+Construye una aplicación JUCE que envíe la
+frecuencia de una voz desde un slider, reciba
+
+29
+00:03:13.793 --> 00:03:22.276
+/tspm/synth/… en el puerto 9001 (aceptando
+float e int), responda /tspm/pong y muestre lo…
+
+30
+00:03:22.326 --> 00:03:28.885
+Dirección /tspm/synth/a/freq y
+argumentos que den la etiqueta ,f.
+
+31
+00:03:28.935 --> 00:03:35.565
+El punto decide el tipo: 440.0
+es float (f), 7 es int (i).
+
+32
+00:03:35.615 --> 00:03:43.778
+✔ Lo medible lo revisa la plataforma;
+la defensa y la calidad, tu docente.

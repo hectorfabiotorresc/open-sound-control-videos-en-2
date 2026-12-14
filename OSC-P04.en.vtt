@@ -1,0 +1,143 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Data wants to sound
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P04 · A 3-channel
+sonifier in Pure Data
+
+3
+00:00:18.431 --> 00:00:27.545
+The Pd patch receives on port 9000 and
+routes /tspm/synth/a/* to three parameters.
+
+4
+00:00:27.595 --> 00:00:35.148
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:35.198 --> 00:00:45.217
+Manizales weather, as it sounds
+with the starting mapping.
+
+6
+00:00:48.068 --> 00:00:56.011
+Save in the designer at least 2 distinct
+mapping configurations that, between them,
+
+7
+00:00:56.061 --> 00:01:01.233
+control frequency and filter cutoff.
+
+8
+00:01:01.283 --> 00:01:09.927
+“What will be checked”: the
+grading criteria, before you start.
+
+9
+00:01:09.977 --> 00:01:25.666
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+10
+00:01:25.716 --> 00:01:42.707
+Mapping “bright”: the same
+data, another curve (exp).
+
+11
+00:01:42.757 --> 00:01:50.624
+Why it matters: Comparing two mappings of
+the same data is the most direct way to
+
+12
+00:01:50.674 --> 00:01:55.215
+hear what the designer decides.
+
+13
+00:01:55.265 --> 00:02:02.978
+Save configurations that use, among them,
+the linear and the exponential curves.
+
+14
+00:02:03.028 --> 00:02:18.546
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+15
+00:02:18.596 --> 00:02:35.637
+Mapping “bright”: the same
+data, another curve (exp).
+
+16
+00:02:35.687 --> 00:02:43.924
+Why it matters: Hearing both with the
+same series trains the ear to choose.
+
+17
+00:02:43.974 --> 00:02:51.687
+5 give?
+
+18
+00:02:51.737 --> 00:02:55.142
+5 give?
+
+19
+00:02:55.192 --> 00:02:58.899
+Work it out and type it: 400
+
+20
+00:02:58.949 --> 00:03:06.740
+Why it matters: In linear it would be 2020
+Hz: almost the whole range would go to
+
+21
+00:03:06.790 --> 00:03:09.796
+the treble.
+
+22
+00:03:09.846 --> 00:03:17.401
+Order the Pd objects to receive
+/tspm/synth/a/freq and play it without clicks.
+
+23
+00:03:17.451 --> 00:03:23.009
+The steps are put in order
+with each row's ↑ arrows.
+
+24
+00:03:23.059 --> 00:03:31.075
+Why it matters: Without [list trim], [route]
+gets the “list” selector and can't find
+
+25
+00:03:31.125 --> 00:03:33.817
+“tspm”.
+
+26
+00:03:33.867 --> 00:03:41.810
+Build (or adapt the course's) a Pd patch
+that receives three data channels and
+
+27
+00:03:41.860 --> 00:03:48.266
+sonifies them with two different
+mappings, switchable over OSC.
+
+28
+00:03:48.316 --> 00:04:08.140
+Mapping “smooth”: each rule takes a
+channel to a parameter with a curve.
+
+29
+00:04:08.190 --> 00:04:28.465
+Mapping “bright”: the same
+data, another curve (exp).
+
+30
+00:04:28.515 --> 00:04:36.688
+✔ The platform checks what is measurable;
+the defence and quality, your teacher.

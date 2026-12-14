@@ -1,0 +1,141 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:11.700
+Everything fits in four bytes
+
+2
+00:00:12.400 --> 00:00:17.700
+OSC-P02 · Building and reading
+messages in hex and in Wireshark
+
+3
+00:00:18.436 --> 00:00:29.168
+Wireshark with the filter udp.port == 9002 and “Decode
+As… → OSC”: every field of the message, split out.
+
+4
+00:00:29.218 --> 00:00:36.771
+The starter code is in the course's
+08_Ejemplos_OSC, ready to copy.
+
+5
+00:00:36.821 --> 00:00:42.842
+In the lab: /a 1 written
+by hand, block by block.
+
+6
+00:00:42.892 --> 00:00:48.376
+First the message /a 1:
+its bytes appear below.
+
+7
+00:00:48.426 --> 00:00:54.802
+Now by hand: each block is 4
+bytes; the padding is zeros.
+
+8
+00:00:57.653 --> 00:00:59.364
+0.
+
+9
+00:00:59.414 --> 00:01:08.084
+“What will be checked”: the
+grading criteria, before you start.
+
+10
+00:01:08.134 --> 00:01:13.766
+First the message /f 1.0:
+its bytes appear below.
+
+11
+00:01:13.816 --> 00:01:19.991
+Now by hand: each block is 4
+bytes; the padding is zeros.
+
+12
+00:01:20.041 --> 00:01:27.906
+Why it matters: 3f 80 00 00 shows up in
+every OSC dump: recognizing it saves hours
+
+13
+00:01:27.956 --> 00:01:32.188
+of debugging.
+
+14
+00:01:32.238 --> 00:01:37.798
+Write by hand the message
+/s with the string "hola".
+
+15
+00:01:37.848 --> 00:01:43.713
+First the message /s "hola":
+its bytes appear below.
+
+16
+00:01:43.763 --> 00:01:50.373
+Now by hand: each block is 4
+bytes; the padding is zeros.
+
+17
+00:01:50.423 --> 00:01:57.982
+Why it matters: Forgetting that a 4-letter
+string takes 8 is the most frequent
+
+18
+00:01:58.032 --> 00:02:02.118
+alignment error.
+
+19
+00:02:02.168 --> 00:02:09.648
+In a dump you see the argument 43 dc 00
+00 with the tag ,f. What value is it?
+
+20
+00:02:09.698 --> 00:02:12.717
+The answer: 440.0
+
+21
+00:02:12.767 --> 00:02:20.788
+Why it matters: The tag rules: the same
+bytes mean different things depending on the
+
+22
+00:02:20.838 --> 00:02:24.074
+type.
+
+23
+00:02:24.124 --> 00:02:25.837
+0?
+
+24
+00:02:25.887 --> 00:02:29.522
+Work it out and type it: 32
+
+25
+00:02:29.572 --> 00:02:37.437
+Why it matters: Computing sizes lets you
+
+26
+00:02:37.487 --> 00:02:42.724
+estimate the bandwidth of a data stream.
+
+27
+00:02:42.774 --> 00:02:50.788
+Write by hand and verify 5 messages:
+int32, float32, string, blob and true/false
+
+28
+00:02:50.838 --> 00:02:57.165
+(the first four with the
+lab, the blob with osc_min).
+
+29
+00:02:57.215 --> 00:03:03.926
+First the message /tspm/synth/a/gate
+1: its bytes appear below.
+
+30
+00:03:03.976 --> 00:03:18.872
+Now by hand: each block is 4
+bytes; the padding is zeros.
